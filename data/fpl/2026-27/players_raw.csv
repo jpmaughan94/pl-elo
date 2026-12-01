@@ -262,7 +262,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 225,660392,8,31,4,Uche,Christantus,Uche,u,has returned to Getafe CF,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 241,433154,8,31,3,McNeil,Dwight,McNeil,a,,,430,5,0,0,0.50,0.39,0.89,9.69,15,0,69,42,0
 555,169593,8,31,1,Matthews,Remi,Matthews,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-577,223723,8,31,2,Tomiyasu,Takehiro,Tomiyasu,i,Calf injury - Expected back 2 Dec,0,189,2,0,0,0.00,0.03,0.03,3.98,5,0,10,17,0
+577,223723,8,31,2,Tomiyasu,Takehiro,Tomiyasu,i,Calf injury - Expected back 5 Dec,0,189,2,0,0,0.00,0.03,0.03,3.98,5,0,10,17,0
 588,570794,8,31,2,Khalaili,Anan,Khalaili,a,,100,773,8,1,0,1.28,1.02,2.30,18.34,21,0,63,81,1
 595,559152,8,31,3,Gozo,Zavier,Gozo,a,,,36,0,0,0,0.44,0.03,0.47,0.68,2,0,8,1,0
 633,605972,8,31,2,Ahanor,Honest,Ahanor,a,,,160,2,0,0,0.00,0.01,0.01,3.17,7,0,10,19,0
@@ -516,7 +516,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 419,221820,16,1,2,Martinez,Lisandro,Martínez,a,,100,717,9,0,0,0.29,0.86,1.15,14.85,16,0,20,48,0
 420,550864,16,1,2,Yoro,Leny,Yoro,a,,100,537,7,0,0,0.18,0.30,0.48,14.66,20,0,2,61,0
 421,606745,16,1,2,Heaven,Ayden,Heaven,a,,100,224,2,0,0,0.12,0.04,0.16,4.95,6,0,12,18,0
-422,230001,16,1,2,Mazraoui,Noussair,Mazraoui,a,,100,257,2,0,1,0.24,0.12,0.36,8.27,11,0,21,24,0
+422,230001,16,1,2,Mazraoui,Noussair,Mazraoui,d,Illness - 50% chance of playing,50,257,2,0,1,0.24,0.12,0.36,8.27,11,0,21,24,0
 423,106760,16,1,2,Shaw,Luke,Shaw,a,,100,470,5,0,1,0.03,0.60,0.63,7.89,8,0,54,39,0
 424,577974,16,1,2,Amass,Harry,Amass,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 425,547676,16,1,2,Fredricson,Tyler,Fredricson,u,Has joined Lausanne-Sport permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
@@ -648,14 +648,14 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 532,223827,20,56,2,Ballard,Daniel,Ballard,i,Hamstring injury - Unknown return date,0,450,5,0,0,0.31,0.16,0.47,8.66,10,0,31,49,1
 533,200834,20,56,2,Mukiele,Nordi,Mukiele,a,,100,861,10,0,0,0.83,0.47,1.30,15.72,14,0,126,109,3
 534,487676,20,56,2,Hume,Trai,Hume,a,,,820,9,0,0,0.61,0.36,0.97,14.51,11,0,108,66,4
-535,201895,20,56,2,Alderete,Omar,Alderete,a,,100,209,2,0,0,0.02,0.02,0.04,4.56,6,0,-19,23,0
+535,201895,20,56,2,Alderete,Omar,Alderete,d,Illness - 75% chance of playing,75,209,2,0,0,0.02,0.02,0.04,4.56,6,0,-19,23,0
 536,434399,20,56,2,Reinildo,Reinildo,Mandava,a,,100,972,11,0,0,0.03,0.39,0.42,14.77,13,0,121,78,4
 537,519634,20,56,2,Seelt,Jenson,Seelt,u,Has joined Swansea City on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 538,477547,20,56,2,Hjelde,Leo Fuhr,Hjelde,u,Has joined KV Mechelen on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 539,167512,20,56,2,O'Nien,Luke,O'Nien,a,,,547,6,0,1,0.33,0.28,0.61,7.32,6,0,95,52,3
 540,105717,20,56,2,Masuaku,Arthur,Masuaku,u,Has joined Konyaspor permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 541,93605,20,56,2,Meunier,Thomas,Meunier,s,Suspended until 20 Dec,0,635,9,0,1,0.49,0.66,1.15,8.33,10,0,75,34,3
-542,484420,20,56,3,E.Le Fée,Enzo,Le Fée,d,Knee injury - 25% chance of playing,25,1021,12,3,1,3.99,1.95,5.94,17.90,16,0,226,72,4
+542,484420,20,56,3,E.Le Fée,Enzo,Le Fée,i,Knee injury - Expected back 13 Dec,0,1021,12,3,1,3.99,1.95,5.94,17.90,16,0,226,72,4
 543,547027,20,56,3,Diarra,Habib,Diarra,i,Muscular injury - Unknown return date,0,70,0,0,1,0.03,0.16,0.19,1.60,1,0,25,3,0
 544,84450,20,56,3,Xhaka,Granit,Xhaka,i,Calf injury - Unknown return date,0,813,10,0,1,0.15,1.82,1.97,15.75,17,0,185,97,2
 545,577669,20,56,3,Sadiki,Noah,Sadiki,a,,,1015,12,0,0,0.49,0.46,0.95,16.41,18,0,170,79,4
