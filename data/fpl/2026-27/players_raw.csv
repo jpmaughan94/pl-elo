@@ -515,17 +515,17 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 416,209365,16,1,2,De Ligt,Matthijs,de Ligt,a,,100,256,2,0,0,0.16,0.11,0.27,6.95,6,0,16,29,0
 417,216051,16,1,2,Dalot,Diogo,Dalot Teixeira,a,,,997,11,0,1,0.37,1.10,1.47,23.12,25,0,102,81,0
 418,95658,16,1,2,Maguire,Harry,Maguire,d,Unspecified injury - 50% chance of playing,50,1089,12,0,1,0.86,0.60,1.46,22.89,24,0,82,90,0
-419,221820,16,1,2,Martinez,Lisandro,Martínez,a,,100,791,10,0,0,0.29,0.88,1.17,16.05,17,0,27,53,0
-420,550864,16,1,2,Yoro,Leny,Yoro,d,Hamstring injury - 50% chance of playing,50,630,9,0,0,0.18,0.39,0.57,16.63,22,0,21,74,0
+419,221820,16,1,2,Martinez,Lisandro,Martínez,d,Unspecified injury - 75% chance of playing,75,791,10,0,0,0.29,0.88,1.17,16.05,17,0,27,53,0
+420,550864,16,1,2,Yoro,Leny,Yoro,i,Hamstring injury - Unknown return date,0,630,9,0,0,0.18,0.39,0.57,16.63,22,0,21,74,0
 421,606745,16,1,2,Heaven,Ayden,Heaven,a,,100,278,2,0,0,0.12,0.05,0.17,6.58,8,0,12,20,0
 422,230001,16,1,2,Mazraoui,Noussair,Mazraoui,a,,100,271,2,0,1,0.24,0.13,0.37,8.33,11,0,24,26,0
-423,106760,16,1,2,Shaw,Luke,Shaw,d,Unspecified injury - 50% chance of playing,50,605,7,1,1,0.63,0.75,1.38,9.97,10,0,73,46,0
+423,106760,16,1,2,Shaw,Luke,Shaw,d,Unspecified injury - 75% chance of playing,75,605,7,1,1,0.63,0.75,1.38,9.97,10,0,73,46,0
 424,577974,16,1,2,Amass,Harry,Amass,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 425,547676,16,1,2,Fredricson,Tyler,Fredricson,u,Has joined Lausanne-Sport permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 426,141746,16,1,3,B.Fernandes,Bruno,Borges Fernandes,a,,100,1170,13,5,4,4.93,3.38,8.31,25.65,27,0,329,86,0
 427,446008,16,1,3,Mbeumo,Bryan,Mbeumo,a,,,1078,12,4,2,5.50,2.21,7.71,23.18,25,0,238,51,0
 428,430871,16,1,3,Cunha,Matheus,Santos Carneiro da Cunha,a,,,872,10,3,4,2.45,1.52,3.97,18.50,19,0,264,57,1
-429,176297,16,1,3,Rashford,Marcus,Rashford,i,Hip injury - Unknown return date,0,352,4,0,0,0.78,0.43,1.21,4.50,3,0,61,18,1
+429,176297,16,1,3,Rashford,Marcus,Rashford,d,Hip injury - 75% chance of playing,75,352,4,0,0,0.78,0.43,1.21,4.50,3,0,61,18,1
 430,184341,16,1,3,Mount,Mason,Mount,a,,100,286,2,0,0,1.32,0.22,1.54,7.36,7,0,60,36,0
 431,493250,16,1,3,Amad,Amad,Diallo,a,,100,471,7,0,0,1.48,0.54,2.02,11.72,13,0,73,40,0
 432,516895,16,1,3,Mainoo,Kobbie,Mainoo,d,Illness - 75% chance of playing,75,832,9,0,1,0.51,0.84,1.35,19.62,20,0,199,129,0
