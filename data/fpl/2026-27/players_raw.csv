@@ -31,7 +31,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 29,72147,2,7,1,M.Bizot,Marco,Bizot,a,,100,90,1,0,0,0.00,0.00,0.00,3.77,4,3,1,0,0
 30,101188,2,7,2,Digne,Lucas,Digne,u,Has joined Paris Saint-Germain permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 32,199796,2,7,2,Cash,Matty,Cash,a,,100,813,9,0,1,0.21,0.74,0.95,14.49,15,0,83,68,2
-33,149484,2,7,2,Mings,Tyrone,Mings,d,Hamstring injury - 75% chance of playing,75,441,4,0,0,0.20,0.03,0.23,6.48,6,0,68,39,2
+33,149484,2,7,2,Mings,Tyrone,Mings,a,,100,441,4,0,0,0.20,0.03,0.23,6.48,6,0,68,39,2
 34,244954,2,7,2,Pau,Pau,Torres,a,,100,830,10,0,1,1.21,0.58,1.79,16.33,17,0,65,53,1
 35,515597,2,7,3,Bogarde,Lamare,Bogarde,a,,,16,0,0,0,0.00,0.00,0.00,0.22,0,0,3,1,0
 36,441302,2,7,2,Maatsen,Ian,Maatsen,a,,100,965,11,0,0,0.54,0.80,1.34,17.65,19,0,101,63,2
@@ -451,7 +451,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 364,214285,14,14,2,Tsimikas,Kostas,Tsimikas,a,,,137,2,0,0,0.04,0.14,0.18,1.14,1,0,17,9,0
 365,489580,14,14,2,Ramsay,Calvin,Ramsay,u,Has joined St Mirren on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 366,494595,14,14,3,Wirtz,Florian,Wirtz,a,,100,1141,14,3,7,2.83,2.77,5.60,15.46,12,0,363,97,5
-367,243298,14,14,3,Gakpo,Cody,Gakpo,i,Calf injury - Expected back 12 Dec,0,601,7,1,3,1.24,1.91,3.15,8.71,5,0,141,47,4
+367,243298,14,14,3,Gakpo,Cody,Gakpo,d,Calf injury - 50% chance of playing,50,601,7,1,3,1.24,1.91,3.15,8.71,5,0,141,47,4
 368,424876,14,14,3,Szoboszlai,Dominik,Szoboszlai,a,,100,931,11,3,1,2.44,2.31,4.75,12.15,9,0,262,89,5
 369,611922,14,14,3,Ngumoha,Rio,Ngumoha,a,,,406,4,1,1,1.07,1.89,2.96,4.76,7,0,118,26,1
 370,223541,14,14,3,Chiesa,Federico,Chiesa,a,,100,2,0,0,0,0.00,0.00,0.00,0.19,0,0,3,0,0
@@ -514,12 +514,12 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 415,596777,16,1,3,Dorgu,Patrick,Dorgu,a,,100,394,5,1,2,1.80,0.40,2.20,7.35,11,0,101,43,0
 416,209365,16,1,2,De Ligt,Matthijs,de Ligt,a,,100,256,2,0,0,0.16,0.11,0.27,6.95,6,0,16,29,0
 417,216051,16,1,2,Dalot,Diogo,Dalot Teixeira,a,,,997,11,0,1,0.37,1.10,1.47,23.12,25,0,102,81,0
-418,95658,16,1,2,Maguire,Harry,Maguire,d,Unspecified injury - 50% chance of playing,50,1089,12,0,1,0.86,0.60,1.46,22.89,24,0,82,90,0
+418,95658,16,1,2,Maguire,Harry,Maguire,a,,100,1089,12,0,1,0.86,0.60,1.46,22.89,24,0,82,90,0
 419,221820,16,1,2,Martinez,Lisandro,Martínez,d,Unspecified injury - 75% chance of playing,75,791,10,0,0,0.29,0.88,1.17,16.05,17,0,27,53,0
 420,550864,16,1,2,Yoro,Leny,Yoro,i,Hamstring injury - Unknown return date,0,630,9,0,0,0.18,0.39,0.57,16.63,22,0,21,74,0
 421,606745,16,1,2,Heaven,Ayden,Heaven,a,,100,278,2,0,0,0.12,0.05,0.17,6.58,8,0,12,20,0
 422,230001,16,1,2,Mazraoui,Noussair,Mazraoui,a,,100,271,2,0,1,0.24,0.13,0.37,8.33,11,0,24,26,0
-423,106760,16,1,2,Shaw,Luke,Shaw,d,Unspecified injury - 75% chance of playing,75,605,7,1,1,0.63,0.75,1.38,9.97,10,0,73,46,0
+423,106760,16,1,2,Shaw,Luke,Shaw,a,,100,605,7,1,1,0.63,0.75,1.38,9.97,10,0,73,46,0
 424,577974,16,1,2,Amass,Harry,Amass,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 425,547676,16,1,2,Fredricson,Tyler,Fredricson,u,Has joined Lausanne-Sport permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 426,141746,16,1,3,B.Fernandes,Bruno,Borges Fernandes,a,,100,1170,13,5,4,4.93,3.38,8.31,25.65,27,0,329,86,0
