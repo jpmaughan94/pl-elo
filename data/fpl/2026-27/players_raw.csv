@@ -652,7 +652,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 529,498016,20,56,1,Roefs,Robin,Roefs,a,,,1350,15,0,0,0.00,0.06,0.06,24.88,23,39,221,0,5
 530,232571,20,56,1,Patterson,Anthony,Patterson,u,Has joined Wrexham permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 531,515046,20,56,1,Ellborg,Melker,Ellborg,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-532,223827,20,56,2,Ballard,Daniel,Ballard,i,Hamstring injury - Unknown return date,0,450,5,0,0,0.31,0.16,0.47,8.66,10,0,31,49,1
+532,223827,20,56,2,Ballard,Daniel,Ballard,i,Hamstring injury - Expected back 2 Jan,0,450,5,0,0,0.31,0.16,0.47,8.66,10,0,31,49,1
 533,200834,20,56,2,Mukiele,Nordi,Mukiele,a,,100,1130,13,0,1,1.08,0.88,1.96,21.09,17,0,188,153,4
 534,487676,20,56,2,Hume,Trai,Hume,a,,,1090,12,1,2,1.44,1.17,2.61,20.55,15,0,170,84,5
 535,201895,20,56,2,Alderete,Omar,Alderete,d,Illness - 75% chance of playing,75,209,2,0,0,0.02,0.02,0.04,4.56,6,0,-19,23,0
@@ -667,7 +667,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 544,84450,20,56,3,Xhaka,Granit,Xhaka,i,Calf injury - Unknown return date,0,813,10,0,1,0.15,1.82,1.97,15.75,17,0,185,97,2
 545,577669,20,56,3,Sadiki,Noah,Sadiki,d,Calf injury - 75% chance of playing,75,1195,14,0,0,0.59,0.53,1.12,20.37,20,0,192,110,5
 546,535818,20,56,3,Adingra,Simon,Adingra,u,Has joined Ajax on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-547,461199,20,56,3,Mundle,Romaine,Mundle,i,Knee injury - Unknown return date,0,1,0,0,0,0.17,0.00,0.17,0.09,0,0,2,1,0
+547,461199,20,56,3,Mundle,Romaine,Mundle,i,Knee injury - Expected back 2 Jan,0,1,0,0,0,0.17,0.00,0.17,0.09,0,0,2,1,0
 548,554197,20,56,3,Rigg,Chris,Rigg,a,,,520,6,0,0,0.42,0.25,0.66,11.46,11,0,74,50,2
 549,549912,20,56,3,Talbi,Chemsdine,Talbi,d,Hamstring injury - 75% chance of playing,75,501,6,0,0,0.54,0.49,1.03,6.35,4,0,53,28,3
 550,699989,20,56,3,Jocelin.T,Djiamgone Jocelin Ta,Bi,a,,,25,0,0,0,0.00,0.03,0.03,0.47,1,0,7,1,0
@@ -679,6 +679,6 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 646,549940,20,56,3,Fofana,Malick,Fofana,a,,,195,0,0,0,0.42,0.03,0.45,6.17,6,0,35,14,0
 651,661313,20,56,4,J.Angulo,Juan,Angulo,a,,,9,0,0,0,0.00,0.00,0.00,0.15,1,0,3,0,0
 668,604211,20,56,3,Tutierov,Tymur,Tutierov,a,,,92,1,0,0,0.02,0.00,0.02,3.79,2,0,10,4,0
-673,171422,20,56,3,Browne,Alan,Browne,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
+673,171422,20,56,3,Browne,Alan,Browne,i,Ankle injury - Unknown return date,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 675,629583,20,56,3,Proctor,Tom,Proctor,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 677,232356,20,56,2,Jones,Jenson,Jones,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
