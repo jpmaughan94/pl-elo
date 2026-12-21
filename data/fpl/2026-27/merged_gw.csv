@@ -10005,7 +10005,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,0,0,0,80,0.00,0.00,0.00,0.00,152,0,0,2026-12-19T15:00:00Z,0,Enes Ünal,FWD,0,0,0,Bournemouth,1,1,True,0
 16,0,0,0,0,0,81,0.00,0.00,0.00,0.00,152,0,0,2026-12-19T15:00:00Z,0,Álvaro Rodríguez,FWD,0,0,0,Bournemouth,1,1,True,0
 16,0,0,-20,0,0,82,0.00,0.00,0.00,0.07,153,4,0,2026-12-19T12:30:00Z,30,Caoimhín Kelleher,GK,1,1,1,Brentford,4,1,True,0
-16,0,0,0,0,0,83,0.00,0.00,0.00,1.56,153,4,0,2026-12-19T12:30:00Z,57,Hákon Rafn Valdimarsson,GK,0,5,0,Brentford,4,1,True,0
+16,0,0,2,0,0,83,0.00,0.00,0.00,1.56,153,4,0,2026-12-19T12:30:00Z,57,Hákon Rafn Valdimarsson,GK,0,5,0,Brentford,4,1,True,0
 16,0,0,0,0,0,84,0.00,0.00,0.00,0.00,153,0,0,2026-12-19T12:30:00Z,0,Nathan Collins,DEF,0,0,0,Brentford,4,1,True,0
 16,0,0,-8,0,5,85,0.00,0.20,0.20,1.63,153,4,0,2026-12-19T12:30:00Z,90,Sepp van den Berg,DEF,0,0,1,Brentford,4,1,True,0
 16,0,0,12,0,4,86,0.17,0.30,0.13,0.88,153,4,0,2026-12-19T12:30:00Z,62,Keane Lewis-Potter,MID,0,0,1,Brentford,4,1,True,0
