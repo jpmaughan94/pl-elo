@@ -1,20 +1,20 @@
 id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,chance_of_playing_next_round,minutes,starts,goals_scored,assists,expected_goals,expected_assists,expected_goal_involvements,expected_goals_conceded,goals_conceded,saves,bps,defensive_contribution,clean_sheets
-1,154561,1,3,1,Raya,David,Raya Martín,a,,100,1419,16,0,0,0.00,0.01,0.01,17.26,14,36,297,0,7
+1,154561,1,3,1,Raya,David,Raya Martín,a,,100,1419,16,0,0,0.00,0.01,0.01,17.56,14,36,297,0,7
 2,109745,1,3,1,Arrizabalaga,Kepa,Arrizabalaga Revuelta,a,,,20,0,0,0,0.00,0.00,0.00,0.26,0,0,4,0,0
 3,437495,1,3,1,Meslier,Illan,Meslier,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-4,226597,1,3,2,Gabriel,Gabriel,dos Santos Magalhães,a,,,1440,16,2,1,2.07,0.37,2.44,17.52,14,0,298,134,7
-5,445122,1,3,2,J.Timber,Jurriën,Timber,a,,100,649,6,1,0,0.67,0.73,1.40,8.78,9,0,92,36,2
+4,226597,1,3,2,Gabriel,Gabriel,dos Santos Magalhães,a,,,1440,16,2,1,2.07,0.37,2.44,17.82,14,0,298,134,7
+5,445122,1,3,2,J.Timber,Jurriën,Timber,a,,100,649,6,1,0,0.67,0.73,1.40,8.88,9,0,91,36,2
 6,462424,1,3,2,Saliba,William,Saliba,a,,100,180,2,0,0,0.26,0.00,0.26,3.13,2,0,23,18,0
 7,499169,1,3,3,Lewis-Skelly,Myles,Lewis-Skelly,a,,,501,6,0,0,0.22,0.68,0.90,3.18,3,0,94,37,3
 8,466075,1,3,2,Calafiori,Riccardo,Calafiori,a,,100,1032,13,1,3,1.26,1.12,2.38,11.09,10,0,192,58,6
-9,448104,1,3,2,Hincapie,Piero,Hincapié,a,,100,340,2,1,0,0.16,0.16,0.32,6.24,4,0,63,37,0
-10,198869,1,3,2,White,Benjamin,White,a,,100,756,10,0,5,0.18,1.94,2.12,8.05,5,0,230,44,5
+9,448104,1,3,2,Hincapie,Piero,Hincapié,a,,100,340,2,1,0,0.16,0.26,0.42,6.54,4,0,63,37,0
+10,198869,1,3,2,White,Benjamin,White,a,,100,756,10,0,5,0.18,1.90,2.08,8.25,5,0,230,44,5
 11,500040,1,3,2,Mosquera,Cristhian,Mosquera,a,,100,168,2,0,0,0.00,0.01,0.01,0.53,0,0,52,10,2
 12,223340,1,3,3,Saka,Bukayo,Saka,i,Thigh injury - Expected back 27 Dec,0,596,7,3,0,3.63,1.20,4.83,5.10,5,0,162,46,4
-13,204480,1,3,3,Rice,Declan,Rice,a,,100,1211,14,0,6,0.61,3.26,3.87,14.56,12,0,300,126,7
-14,232413,1,3,3,Eze,Eberechi,Eze,a,,,534,5,2,1,1.65,0.65,2.30,7.00,4,0,144,40,1
-15,184029,1,3,3,Ødegaard,Martin,Ødegaard,a,,,1293,16,5,1,3.71,3.72,7.43,15.32,14,0,372,66,7
-16,248857,1,3,3,Madueke,Noni,Madueke,a,,100,889,10,2,1,1.87,2.17,4.04,12.36,9,0,201,48,4
+13,204480,1,3,3,Rice,Declan,Rice,a,,100,1211,14,0,6,0.61,3.26,3.87,14.86,12,0,300,126,7
+14,232413,1,3,3,Eze,Eberechi,Eze,a,,,534,5,2,1,1.65,0.65,2.30,7.10,4,0,144,40,1
+15,184029,1,3,3,Ødegaard,Martin,Ødegaard,a,,,1293,16,5,1,3.71,3.75,7.46,15.62,14,0,370,66,7
+16,248857,1,3,3,Madueke,Noni,Madueke,a,,100,889,10,2,1,2.05,2.17,4.22,12.56,9,0,201,48,4
 17,195384,1,3,3,Merino,Mikel,Merino Zazón,a,,,373,3,0,1,1.50,0.68,2.18,5.04,2,0,89,40,2
 18,444145,1,3,3,Martinelli,Gabriel,Martinelli Silva,u,Has joined Al Hilal permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 19,481655,1,3,3,Zubimendi,Martín,Zubimendi Ibáñez,a,,100,107,0,0,0,0.21,0.06,0.27,1.58,0,0,24,12,0
@@ -23,11 +23,11 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 23,438098,1,3,3,Fábio Vieira,Fábio,Ferreira Vieira,u,Has joined Hamburger SV permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 24,200641,1,3,3,Nelson,Reiss,Nelson,u,has departed the club as a free agent.,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 25,224117,1,3,4,Gyökeres,Viktor,Gyökeres,a,,,334,2,0,1,2.02,1.14,3.16,4.43,0,0,66,24,2
-26,219847,1,3,4,Havertz,Kai,Havertz,a,,100,1147,14,6,1,4.95,0.88,5.83,13.89,14,0,251,40,6
+26,219847,1,3,4,Havertz,Kai,Havertz,a,,100,1147,14,6,1,4.80,0.88,5.68,14.19,14,0,251,40,6
 27,205651,1,3,4,G.Jesus,Gabriel,Fernando de Jesus,u,Has joined FC Barcelona permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-31,199798,1,3,2,Konsa,Ezri,Konsa Ngoyo,a,,100,1091,12,1,0,0.65,0.07,0.72,13.86,12,0,232,93,5
-452,208706,1,3,3,Bruno G.,Bruno,Guimarães Rodriguez Moura,a,,100,856,10,3,0,1.56,0.86,2.42,13.19,11,0,223,90,4
-557,439509,1,3,3,Tzolis,Christos,Tzolis,a,,100,772,10,1,4,1.12,1.70,2.82,9.18,10,0,184,45,4
+31,199798,1,3,2,Konsa,Ezri,Konsa Ngoyo,a,,100,1091,12,1,0,0.65,0.07,0.72,14.16,12,0,230,93,5
+452,208706,1,3,3,Bruno G.,Bruno,Guimarães Rodriguez Moura,a,,100,856,10,3,0,1.60,0.94,2.54,13.49,11,0,221,91,4
+557,439509,1,3,3,Tzolis,Christos,Tzolis,a,,100,772,10,1,4,1.15,1.69,2.84,9.48,10,0,184,45,4
 29,72147,2,7,1,M.Bizot,Marco,Bizot,a,,100,90,1,0,0,0.00,0.00,0.00,3.77,4,3,1,0,0
 30,101188,2,7,2,Digne,Lucas,Digne,u,Has joined Paris Saint-Germain permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 32,199796,2,7,2,Cash,Matty,Cash,a,,100,846,9,0,1,0.21,0.74,0.95,14.73,15,0,91,70,2
@@ -509,29 +509,29 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 653,595480,15,43,3,Samba,Floyd,Samba,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 43,166989,16,1,3,Tielemans,Youri,Tielemans,a,,100,1049,14,1,1,1.17,1.33,2.50,20.86,24,0,280,129,0
 131,535301,16,1,3,Baleba,Carlos,Baleba,i,Hamstring injury - Expected back 1 Feb,0,232,3,0,0,0.14,0.05,0.19,4.76,6,0,33,31,0
-162,532605,16,1,3,Andrey Santos,Andrey,Nascimento dos Santos,a,,,571,7,0,0,0.24,0.38,0.62,12.68,17,0,113,71,0
+162,532605,16,1,3,Andrey Santos,Andrey,Nascimento dos Santos,a,,,571,7,0,0,0.24,0.39,0.63,12.78,17,0,119,71,0
 325,59735,16,1,1,Darlow,Karl,Darlow,a,,100,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-412,465247,16,1,1,Lammens,Senne,Lammens,a,,,1440,16,0,0,0.00,0.04,0.04,30.75,35,53,146,0,0
+412,465247,16,1,1,Lammens,Senne,Lammens,a,,,1440,16,0,0,0.00,0.04,0.04,30.85,35,53,146,0,0
 413,451302,16,1,1,Bayindir,Altay,Bayındır,u,Has joined Celta Vigo on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 414,21205,16,1,1,Heaton,Tom,Heaton,a,,100,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-415,596777,16,1,3,Dorgu,Patrick,Dorgu,a,,100,466,5,1,2,1.87,0.47,2.34,8.01,12,0,115,48,0
+415,596777,16,1,3,Dorgu,Patrick,Dorgu,a,,100,466,5,1,2,1.87,0.51,2.38,7.89,12,0,116,48,0
 416,209365,16,1,2,De Ligt,Matthijs,de Ligt,d,Unspecified injury - 75% chance of playing,75,256,2,0,0,0.16,0.11,0.27,6.95,6,0,16,29,0
-417,216051,16,1,2,Dalot,Diogo,Dalot Teixeira,a,,,1173,13,0,1,0.53,1.34,1.87,26.07,30,0,108,96,0
-418,95658,16,1,2,Maguire,Harry,Maguire,a,,100,1269,14,0,2,1.38,0.66,2.04,25.84,29,0,98,96,0
+417,216051,16,1,2,Dalot,Diogo,Dalot Teixeira,a,,,1173,13,0,1,0.62,1.34,1.96,26.17,30,0,107,96,0
+418,95658,16,1,2,Maguire,Harry,Maguire,a,,100,1269,14,0,2,1.38,0.65,2.03,25.94,29,0,98,96,0
 419,221820,16,1,2,Martinez,Lisandro,Martínez,d,Unspecified injury - 50% chance of playing,50,791,10,0,0,0.29,0.88,1.17,16.05,17,0,27,53,0
 420,550864,16,1,2,Yoro,Leny,Yoro,i,Hamstring injury - Unknown return date,0,630,9,0,0,0.18,0.39,0.57,16.63,22,0,21,74,0
 421,606745,16,1,2,Heaven,Ayden,Heaven,a,,100,340,3,0,0,0.12,0.05,0.17,8.44,10,0,14,25,0
-422,230001,16,1,2,Mazraoui,Noussair,Mazraoui,a,,100,359,3,0,1,0.24,0.15,0.39,9.42,14,0,23,31,0
-423,106760,16,1,2,Shaw,Luke,Shaw,a,,100,785,9,1,1,0.63,0.79,1.42,12.92,15,0,79,56,0
+422,230001,16,1,2,Mazraoui,Noussair,Mazraoui,a,,100,359,3,0,1,0.24,0.15,0.39,9.52,14,0,23,31,0
+423,106760,16,1,2,Shaw,Luke,Shaw,a,,100,785,9,1,1,0.63,0.79,1.42,13.02,15,0,79,56,0
 424,577974,16,1,2,Amass,Harry,Amass,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 425,547676,16,1,2,Fredricson,Tyler,Fredricson,u,Has joined Lausanne-Sport permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-426,141746,16,1,3,B.Fernandes,Bruno,Borges Fernandes,a,,100,1350,15,7,4,6.38,4.14,10.52,28.60,32,0,408,98,0
-427,446008,16,1,3,Mbeumo,Bryan,Mbeumo,a,,,1246,14,5,2,6.80,2.49,9.29,26.13,30,0,276,58,0
+426,141746,16,1,3,B.Fernandes,Bruno,Borges Fernandes,a,,100,1350,15,7,4,6.37,4.31,10.68,28.70,32,0,408,98,0
+427,446008,16,1,3,Mbeumo,Bryan,Mbeumo,a,,,1246,14,5,2,6.80,2.49,9.29,26.23,30,0,276,58,0
 428,430871,16,1,3,Cunha,Matheus,Santos Carneiro da Cunha,a,,100,883,10,3,4,2.45,1.56,4.01,18.50,19,0,269,60,1
-429,176297,16,1,3,Rashford,Marcus,Rashford,a,,100,487,5,0,2,1.34,1.36,2.70,6.08,7,0,94,20,1
-430,184341,16,1,3,Mount,Mason,Mount,a,,100,421,4,0,0,1.69,0.44,2.13,9.65,11,0,85,49,0
+429,176297,16,1,3,Rashford,Marcus,Rashford,a,,100,487,5,0,2,1.48,1.36,2.84,6.18,7,0,94,20,1
+430,184341,16,1,3,Mount,Mason,Mount,a,,100,421,4,0,0,1.75,0.45,2.20,9.87,11,0,85,49,0
 431,493250,16,1,3,Amad,Amad,Diallo,a,,100,474,7,0,0,1.56,0.55,2.11,11.72,13,0,77,40,0
-432,516895,16,1,3,Mainoo,Kobbie,Mainoo,a,,100,937,10,0,1,0.67,1.02,1.69,20.71,23,0,229,135,0
+432,516895,16,1,3,Mainoo,Kobbie,Mainoo,a,,100,937,10,0,1,0.69,1.02,1.71,20.81,23,0,229,136,0
 433,232112,16,1,3,Ugarte,Manuel,Ugarte Ribeiro,i,Knee injury - Unknown return date,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 434,547037,16,1,3,J.Fletcher,Jack,Fletcher,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 435,576628,16,1,3,Lacey,Shea,Lacey,a,,,96,0,0,0,0.43,0.16,0.59,1.62,2,0,32,4,0
