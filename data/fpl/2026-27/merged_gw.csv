@@ -9976,33 +9976,33 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,0,0,0,25,0.00,0.00,0.00,0.00,151,0,0,2026-12-20T16:30:00Z,0,Viktor Gyökeres,FWD,0,0,0,Arsenal,2,3,True,0
 16,0,2,38,0,4,26,0.04,0.53,0.49,2.84,151,2,1,2026-12-20T16:30:00Z,90,Kai Havertz,FWD,0,0,1,Arsenal,2,3,True,0
 16,0,0,0,0,0,27,0.00,0.00,0.00,0.00,151,0,0,2026-12-20T16:30:00Z,0,Gabriel Fernando de Jesus,FWD,0,0,0,Arsenal,2,3,True,0
-16,0,0,4,0,0,28,0.00,0.00,0.00,1.56,155,2,0,2026-12-21T20:00:00Z,90,Emiliano Martínez Romero,GK,0,1,1,Chelsea,2,0,True,0
+16,0,0,4,0,0,28,0.00,0.00,0.00,1.42,155,2,0,2026-12-21T20:00:00Z,90,Emiliano Martínez Romero,GK,0,1,1,Chelsea,2,0,True,0
 16,0,0,0,0,0,29,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Marco Bizot,GK,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,30,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Lucas Digne,DEF,0,0,0,Aston Villa,2,0,False,0
 16,0,0,6,0,4,31,0.00,0.01,0.01,2.84,151,2,0,2026-12-20T16:30:00Z,90,Ezri Konsa Ngoyo,DEF,0,0,1,Arsenal,2,3,True,0
-16,0,0,19,1,5,32,0.00,0.00,0.00,0.37,155,0,0,2026-12-21T20:00:00Z,77,Matty Cash,DEF,0,0,1,Aston Villa,2,0,False,0
-16,0,0,4,0,5,33,0.00,0.00,0.00,0.75,155,0,0,2026-12-21T20:00:00Z,12,Tyrone Mings,DEF,0,0,0,Aston Villa,2,0,False,0
-16,0,0,29,1,11,34,0.00,0.00,0.00,1.12,155,0,0,2026-12-21T20:00:00Z,90,Pau Torres,DEF,0,0,1,Aston Villa,2,0,False,0
+16,0,0,19,1,6,32,0.00,0.00,0.00,0.39,155,0,0,2026-12-21T20:00:00Z,77,Matty Cash,DEF,0,0,1,Aston Villa,2,0,False,0
+16,0,0,5,0,6,33,0.00,0.00,0.00,1.01,155,0,0,2026-12-21T20:00:00Z,12,Tyrone Mings,DEF,0,0,0,Aston Villa,2,0,False,0
+16,0,0,30,1,12,34,0.00,0.00,0.00,1.40,155,0,0,2026-12-21T20:00:00Z,90,Pau Torres,DEF,0,0,1,Aston Villa,2,0,False,0
 16,0,0,0,0,0,35,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Lamare Bogarde,MID,0,0,0,Aston Villa,2,0,False,0
-16,0,0,26,1,10,36,0.06,0.35,0.29,1.12,155,0,0,2026-12-21T20:00:00Z,90,Ian Maatsen,DEF,0,0,1,Aston Villa,2,0,False,0
+16,0,0,27,1,11,36,0.06,0.35,0.29,1.40,155,0,0,2026-12-21T20:00:00Z,90,Ian Maatsen,DEF,0,0,1,Aston Villa,2,0,False,0
 16,0,0,0,0,0,37,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Victor Lindelöf,DEF,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,38,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Andrés García,DEF,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,39,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Kosta Nedeljkovic,DEF,0,0,0,Aston Villa,2,0,False,0
-16,0,0,20,0,3,40,0.07,0.18,0.11,1.56,155,2,0,2026-12-21T20:00:00Z,90,Morgan Rogers,MID,0,0,1,Chelsea,2,0,True,0
-16,0,0,2,0,2,41,0.01,0.01,0.00,0.75,155,0,0,2026-12-21T20:00:00Z,12,Emiliano Buendía Stati,MID,0,0,0,Aston Villa,2,0,False,0
+16,0,0,20,0,3,40,0.07,0.17,0.10,1.42,155,2,0,2026-12-21T20:00:00Z,90,Morgan Rogers,MID,0,0,1,Chelsea,2,0,True,0
+16,0,0,2,0,2,41,0.01,0.01,0.00,1.01,155,0,0,2026-12-21T20:00:00Z,12,Emiliano Buendía Stati,MID,0,0,0,Aston Villa,2,0,False,0
 16,0,0,3,0,1,42,0.00,0.00,0.00,0.28,160,1,0,2026-12-20T14:00:00Z,10,Evann Guessand,MID,0,0,0,Crystal Palace,2,2,False,0
 16,0,0,4,0,4,43,0.01,0.01,0.00,0.00,151,0,0,2026-12-20T16:30:00Z,24,Youri Tielemans,MID,0,0,0,Man Utd,2,3,False,0
 16,0,0,0,0,0,44,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Leon Bailey,MID,0,0,0,Aston Villa,2,0,False,0
-16,0,0,5,1,6,45,0.02,0.10,0.08,0.58,155,0,0,2026-12-21T20:00:00Z,87,John McGinn,MID,0,0,1,Aston Villa,2,0,False,1
-16,0,0,4,0,3,46,0.00,0.00,0.00,0.54,155,0,0,2026-12-21T20:00:00Z,2,Ross Barkley,MID,0,0,0,Aston Villa,2,0,False,0
-16,0,0,7,1,8,47,0.00,0.00,0.00,1.12,155,0,0,2026-12-21T20:00:00Z,90,Boubacar Kamara,MID,0,0,1,Aston Villa,2,0,False,0
+16,0,0,5,1,6,45,0.02,0.10,0.08,0.72,155,0,0,2026-12-21T20:00:00Z,87,John McGinn,MID,0,0,1,Aston Villa,2,0,False,1
+16,0,0,4,0,3,46,0.00,0.00,0.00,0.68,155,0,0,2026-12-21T20:00:00Z,2,Ross Barkley,MID,0,0,0,Aston Villa,2,0,False,0
+16,0,0,9,1,9,47,0.00,0.00,0.00,1.40,155,0,0,2026-12-21T20:00:00Z,90,Boubacar Kamara,MID,0,0,1,Aston Villa,2,0,False,0
 16,0,0,0,0,0,48,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Amadou Onana,MID,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,49,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Samuel Iling-Junior,MID,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,50,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Bradley Burrowes,MID,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,51,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,George Hemmings,MID,0,0,0,Aston Villa,2,0,False,0
-16,0,3,45,1,2,52,0.00,1.05,1.05,0.35,155,0,2,2026-12-21T20:00:00Z,72,Alysson Edward Franco da Rocha dos Santos,MID,0,0,1,Aston Villa,2,0,False,1
-16,2,2,38,1,8,53,0.31,0.33,0.02,0.37,155,0,0,2026-12-21T20:00:00Z,77,Johan Manzambi,MID,0,0,1,Aston Villa,2,0,False,0
-16,0,0,-2,0,9,54,0.00,0.00,0.00,0.31,155,0,0,2026-12-21T20:00:00Z,54,Joao Gomes,MID,1,0,1,Aston Villa,2,0,False,0
+16,0,3,45,1,2,52,0.00,0.88,0.88,0.37,155,0,2,2026-12-21T20:00:00Z,72,Alysson Edward Franco da Rocha dos Santos,MID,0,0,1,Aston Villa,2,0,False,1
+16,2,2,38,1,8,53,0.18,0.20,0.02,0.39,155,0,0,2026-12-21T20:00:00Z,77,Johan Manzambi,MID,0,0,1,Aston Villa,2,0,False,0
+16,0,0,-2,0,9,54,0.00,0.00,0.00,0.33,155,0,0,2026-12-21T20:00:00Z,54,Joao Gomes,MID,1,0,1,Aston Villa,2,0,False,0
 16,0,0,0,0,0,55,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Ollie Watkins,FWD,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,56,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Tammy Abraham,FWD,0,0,0,Aston Villa,2,0,False,0
 16,0,0,11,0,0,57,0.00,0.00,0.00,1.24,152,1,0,2026-12-19T15:00:00Z,90,Đorđe Petrović,GK,0,2,1,Bournemouth,1,1,True,0
@@ -10084,7 +10084,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,0,0,0,133,0.00,0.00,0.00,0.00,154,0,0,2026-12-20T14:00:00Z,0,Tom Watson,MID,0,0,0,Brighton,0,4,True,0
 16,0,0,0,0,0,134,0.00,0.00,0.00,0.00,154,0,0,2026-12-20T14:00:00Z,0,Nehemiah Oriola,MID,0,0,0,Brighton,0,4,True,0
 16,0,0,0,0,0,135,0.00,0.00,0.00,0.00,154,0,0,2026-12-20T14:00:00Z,0,Zadok Yohanna,MID,0,0,0,Brighton,0,4,True,0
-16,0,0,5,0,0,136,0.00,0.21,0.21,1.56,155,2,0,2026-12-21T20:00:00Z,90,Danny Welbeck,FWD,0,0,1,Chelsea,2,0,True,0
+16,0,0,5,0,0,136,0.00,0.29,0.29,1.42,155,2,0,2026-12-21T20:00:00Z,90,Danny Welbeck,FWD,0,0,1,Chelsea,2,0,True,0
 16,0,0,0,0,0,137,0.00,0.00,0.00,0.00,154,0,0,2026-12-20T14:00:00Z,0,Stefanos Tzimas,FWD,0,0,0,Brighton,0,4,True,0
 16,0,0,12,1,6,138,0.13,0.36,0.23,1.02,154,0,0,2026-12-20T14:00:00Z,79,Charalampos Kostoulas,FWD,0,0,1,Brighton,0,4,True,0
 16,0,0,0,0,0,139,0.00,0.00,0.00,0.00,154,0,0,2026-12-20T14:00:00Z,0,Evan Ferguson,FWD,0,0,0,Brighton,0,4,True,0
@@ -10092,29 +10092,29 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,0,0,0,141,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Filip Jörgensen,GK,0,0,0,Chelsea,2,0,True,0
 16,0,0,0,0,0,142,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Reece James,DEF,0,0,0,Chelsea,2,0,True,0
 16,0,0,0,0,0,143,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Trevoh Chalobah,DEF,0,0,0,Chelsea,2,0,True,0
-16,0,0,1,0,3,144,0.02,0.05,0.03,1.19,155,2,0,2026-12-21T20:00:00Z,61,Malo Gusto,DEF,0,0,1,Chelsea,2,0,True,0
+16,0,0,4,0,6,144,0.02,0.05,0.03,1.04,155,2,0,2026-12-21T20:00:00Z,61,Malo Gusto,DEF,0,0,1,Chelsea,2,0,True,0
 16,0,0,0,0,0,145,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Wesley Fofana,DEF,0,0,0,Chelsea,2,0,True,0
 16,0,0,0,0,0,146,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Benoît Badiashile Mukinayi,DEF,0,0,0,Chelsea,2,0,True,0
 16,0,0,0,0,0,147,0.00,0.00,0.00,0.00,157,0,0,2026-12-19T17:30:00Z,0,Tosin Adarabioyo,DEF,0,0,0,Spurs,1,2,False,0
 16,0,0,0,0,0,148,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Jorrel Hato,DEF,0,0,0,Chelsea,2,0,True,0
-16,0,0,-4,0,2,149,0.01,0.08,0.07,1.56,155,2,0,2026-12-21T20:00:00Z,90,Levi Samuels Colwill,DEF,0,0,1,Chelsea,2,0,True,1
+16,0,0,-4,0,2,149,0.01,0.06,0.05,1.42,155,2,0,2026-12-21T20:00:00Z,90,Levi Samuels Colwill,DEF,0,0,1,Chelsea,2,0,True,1
 16,0,0,0,0,0,150,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Mamadou Sarr,DEF,0,0,0,Chelsea,2,0,True,0
-16,0,0,12,0,7,151,0.01,0.01,0.00,1.56,155,2,0,2026-12-21T20:00:00Z,90,Josh Acheampong,DEF,0,0,1,Chelsea,2,0,True,0
+16,0,0,12,0,7,151,0.01,0.01,0.00,1.42,155,2,0,2026-12-21T20:00:00Z,90,Josh Acheampong,DEF,0,0,1,Chelsea,2,0,True,0
 16,0,0,0,0,0,152,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Marco Palestra,DEF,0,0,0,Chelsea,2,0,True,0
 16,0,0,10,0,14,153,0.03,0.15,0.12,1.19,160,2,0,2026-12-20T14:00:00Z,90,Axel Disasi,DEF,0,0,1,Crystal Palace,2,2,False,0
-16,0,0,9,0,6,154,0.08,0.24,0.16,0.38,155,0,0,2026-12-21T20:00:00Z,28,Cole Palmer,MID,0,0,0,Chelsea,2,0,True,0
+16,0,0,9,0,6,154,0.08,0.25,0.17,0.38,155,0,0,2026-12-21T20:00:00Z,28,Cole Palmer,MID,0,0,0,Chelsea,2,0,True,0
 16,1,0,23,1,5,155,0.54,0.66,0.12,0.07,158,0,0,2026-12-19T15:00:00Z,77,Enzo Fernández,MID,0,0,1,Man City,1,2,True,0
-16,0,0,16,0,5,156,0.26,0.42,0.16,1.56,155,2,0,2026-12-21T20:00:00Z,90,Pedro Lomba Neto,MID,0,0,1,Chelsea,2,0,True,0
-16,0,0,26,0,6,157,0.07,0.21,0.14,1.56,155,2,0,2026-12-21T20:00:00Z,90,Estêvão Almeida de Oliveira Gonçalves,MID,0,0,1,Chelsea,2,0,True,0
+16,0,0,14,0,4,156,0.27,0.52,0.25,1.42,155,2,0,2026-12-21T20:00:00Z,90,Pedro Lomba Neto,MID,0,0,1,Chelsea,2,0,True,0
+16,0,0,26,0,6,157,0.07,0.26,0.19,1.42,155,2,0,2026-12-21T20:00:00Z,90,Estêvão Almeida de Oliveira Gonçalves,MID,0,0,1,Chelsea,2,0,True,0
 16,0,0,0,0,0,158,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Jamie Bynoe-Gittens,MID,0,0,0,Chelsea,2,0,True,0
-16,0,0,24,0,14,159,0.17,0.17,0.00,1.56,155,2,0,2026-12-21T20:00:00Z,90,Moisés Caicedo Corozo,MID,0,0,1,Chelsea,2,0,True,0
+16,0,0,24,0,14,159,0.17,0.17,0.00,1.42,155,2,0,2026-12-21T20:00:00Z,90,Moisés Caicedo Corozo,MID,0,0,1,Chelsea,2,0,True,0
 16,0,0,0,0,0,160,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Alejandro Garnacho Ferreyra,MID,0,0,0,Aston Villa,2,0,False,0
-16,0,0,18,0,5,161,0.04,0.04,0.00,1.19,155,2,0,2026-12-21T20:00:00Z,61,Roméo Lavia,MID,0,0,1,Chelsea,2,0,True,0
+16,0,0,20,0,5,161,0.04,0.04,0.00,1.04,155,2,0,2026-12-21T20:00:00Z,61,Roméo Lavia,MID,0,0,1,Chelsea,2,0,True,0
 16,0,0,9,0,1,162,0.02,0.02,0.00,1.19,151,3,0,2026-12-20T16:30:00Z,65,Andrey Nascimento dos Santos,MID,0,0,1,Man Utd,2,3,False,1
 16,0,0,0,0,0,163,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Dário Luís Essugo,MID,0,0,0,Chelsea,2,0,True,0
 16,0,0,0,0,0,164,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Geovany Quenda,MID,0,0,0,Chelsea,2,0,True,0
-16,0,0,2,0,0,165,0.00,0.04,0.04,0.38,155,0,0,2026-12-21T20:00:00Z,28,João Pedro Junqueira de Jesus,FWD,0,0,0,Chelsea,2,0,True,0
-16,0,0,13,1,5,166,0.20,0.32,0.12,0.58,155,0,0,2026-12-21T20:00:00Z,87,Nicolas Jackson,FWD,0,0,1,Aston Villa,2,0,False,0
+16,0,0,2,0,0,165,0.00,0.03,0.03,0.38,155,0,0,2026-12-21T20:00:00Z,28,João Pedro Junqueira de Jesus,FWD,0,0,0,Chelsea,2,0,True,0
+16,0,0,11,1,5,166,0.17,0.31,0.14,0.72,155,0,0,2026-12-21T20:00:00Z,87,Nicolas Jackson,FWD,0,0,1,Aston Villa,2,0,False,0
 16,0,3,37,1,2,167,0.10,0.76,0.66,0.17,159,0,1,2026-12-20T14:00:00Z,67,Liam Delap,FWD,0,0,1,Nott'm Forest,1,2,True,0
 16,0,0,0,0,0,168,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Marc Guiu Paz,FWD,0,0,0,Chelsea,2,0,True,0
 16,0,0,0,0,0,169,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Shumaira Mheuka,FWD,0,0,0,Chelsea,2,0,True,0
@@ -10516,7 +10516,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,10,0,4,565,0.01,0.01,0.00,0.88,153,4,0,2026-12-19T12:30:00Z,62,Mamadou Sangaré,MID,0,0,1,Brentford,4,1,True,0
 16,0,2,24,0,5,566,0.05,0.98,0.93,1.24,152,1,1,2026-12-19T15:00:00Z,90,António João Pereira de Albuquerque Tavares da Silva,DEF,0,0,1,Bournemouth,1,1,True,0
 16,0,0,14,0,0,567,0.00,0.00,0.00,1.53,153,1,0,2026-12-19T12:30:00Z,90,Lukás Hornícek,GK,0,2,1,Newcastle,4,1,False,0
-16,0,0,-5,0,1,568,0.07,0.24,0.17,0.08,155,0,0,2026-12-21T20:00:00Z,10,Valentín Barco,MID,0,0,0,Chelsea,2,0,True,1
+16,0,0,-5,0,1,568,0.07,0.36,0.29,0.08,155,0,0,2026-12-21T20:00:00Z,10,Valentín Barco,MID,0,0,0,Chelsea,2,0,True,1
 16,0,0,4,0,3,569,0.00,0.00,0.00,2.98,156,3,0,2026-12-19T15:00:00Z,45,Gonzalo García,FWD,0,0,0,Fulham,0,3,False,0
 16,0,0,0,0,0,570,0.00,0.00,0.00,0.00,156,0,0,2026-12-19T15:00:00Z,0,César Palacios,MID,0,0,0,Fulham,0,3,False,0
 16,0,0,13,0,14,571,0.02,0.02,0.00,2.21,154,3,0,2026-12-20T14:00:00Z,79,Florentino Ibrain Morris Luís,MID,0,0,1,Ipswich Town,0,4,False,0
@@ -10531,7 +10531,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,12,0,8,580,0.02,0.02,0.00,3.93,156,3,0,2026-12-19T15:00:00Z,90,Shea Charles,MID,0,0,1,Fulham,0,3,False,1
 16,0,0,4,0,12,581,0.03,0.43,0.40,0.81,159,1,0,2026-12-20T14:00:00Z,90,Ousmane Diomande,DEF,0,0,1,Nott'm Forest,1,2,True,1
 16,0,0,0,0,0,582,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Brian Madjo,FWD,0,0,0,Aston Villa,2,0,False,0
-16,0,0,11,0,2,583,0.17,0.21,0.04,1.48,155,2,0,2026-12-21T20:00:00Z,79,Pep Chavarría,DEF,0,0,1,Chelsea,2,0,True,0
+16,0,0,11,0,2,583,0.17,0.21,0.04,1.33,155,2,0,2026-12-21T20:00:00Z,79,Pep Chavarría,DEF,0,0,1,Chelsea,2,0,True,0
 16,1,0,23,0,12,584,0.23,0.25,0.02,1.84,152,1,0,2026-12-19T15:00:00Z,90,Gustavo Hamer,MID,0,0,1,Coventry City,1,1,False,0
 16,0,0,1,0,7,585,0.00,0.00,0.00,1.41,158,1,0,2026-12-19T15:00:00Z,45,Lucas Herrington,DEF,0,0,0,Hull City,1,2,False,0
 16,0,0,3,0,10,586,0.00,0.01,0.01,2.19,158,2,0,2026-12-19T15:00:00Z,90,Nobel Mendy,DEF,0,0,1,Hull City,1,2,False,0
@@ -10545,7 +10545,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,0,0,0,594,0.00,0.00,0.00,0.00,154,0,0,2026-12-20T14:00:00Z,0,Promise David,FWD,0,0,0,Brighton,0,4,True,0
 16,0,0,0,0,0,595,0.00,0.00,0.00,0.00,160,0,0,2026-12-20T14:00:00Z,0,Zavier Gozo,MID,0,0,0,Crystal Palace,2,2,False,0
 16,0,0,0,0,0,596,0.00,0.00,0.00,0.00,155,0,0,2026-12-21T20:00:00Z,0,Matteo Ruggeri,DEF,0,0,0,Aston Villa,2,0,False,0
-16,0,1,34,1,0,597,0.00,0.00,0.00,1.12,155,0,0,2026-12-21T20:00:00Z,90,Zion Suzuki,GK,0,5,1,Aston Villa,2,0,False,1
+16,0,1,34,1,0,597,0.00,0.00,0.00,1.40,155,0,0,2026-12-21T20:00:00Z,90,Zion Suzuki,GK,0,5,1,Aston Villa,2,0,False,1
 16,0,0,25,1,7,598,0.01,0.10,0.09,0.32,156,0,0,2026-12-19T15:00:00Z,90,Nico Elvedi,DEF,0,0,1,Leeds,0,3,True,1
 16,0,0,3,0,0,599,0.00,0.00,0.00,0.83,152,0,0,2026-12-19T15:00:00Z,26,Sidiki Cherif,FWD,0,0,0,Coventry City,1,1,False,0
 16,0,0,3,0,0,600,0.01,0.01,0.00,0.10,154,0,0,2026-12-20T14:00:00Z,3,Ibrahim Osman,MID,0,0,0,Brighton,0,4,True,0
@@ -10559,7 +10559,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,0,0,0,608,0.00,0.00,0.00,0.00,152,0,0,2026-12-19T15:00:00Z,0,Daniel Jebbison,FWD,0,0,0,Bournemouth,1,1,True,0
 16,0,0,0,0,0,609,0.00,0.00,0.00,0.00,153,0,0,2026-12-19T12:30:00Z,0,Leo Shahar,DEF,0,0,0,Newcastle,4,1,False,0
 16,0,0,0,0,0,610,0.00,0.00,0.00,0.00,156,0,0,2026-12-19T15:00:00Z,0,Luc De Fougerolles,DEF,0,0,0,Fulham,0,3,False,0
-16,0,0,4,0,5,611,0.00,0.00,0.00,0.54,155,0,0,2026-12-21T20:00:00Z,2,Aaron Wan-Bissaka,DEF,0,0,0,Aston Villa,2,0,False,0
+16,0,0,4,0,5,611,0.00,0.00,0.00,0.68,155,0,0,2026-12-21T20:00:00Z,2,Aaron Wan-Bissaka,DEF,0,0,0,Aston Villa,2,0,False,0
 16,0,0,0,0,0,612,0.00,0.00,0.00,0.00,160,0,0,2026-12-20T14:00:00Z,0,Dayann Méthalie,DEF,0,0,0,Sunderland,2,2,True,0
 16,0,0,17,0,14,613,0.12,0.13,0.01,0.86,160,2,0,2026-12-20T14:00:00Z,90,Jules Ahoka,MID,0,0,1,Sunderland,2,2,True,1
 16,0,0,0,0,0,614,0.00,0.00,0.00,0.00,154,0,0,2026-12-20T14:00:00Z,0,Jaouen Hadjam,DEF,0,0,0,Brighton,0,4,True,0
@@ -10578,8 +10578,8 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,1,0,22,0,7,627,0.23,0.30,0.07,1.17,157,1,0,2026-12-19T17:30:00Z,88,Bradley Barcola,MID,0,0,1,Liverpool,1,2,True,0
 16,0,0,0,0,0,628,0.00,0.00,0.00,0.00,158,0,0,2026-12-19T15:00:00Z,0,Allan Andrade Elias,MID,0,0,0,Man City,1,2,True,0
 16,0,0,0,0,0,629,0.00,0.00,0.00,0.00,156,0,0,2026-12-19T15:00:00Z,0,Michael Zetterer,GK,0,0,0,Leeds,0,3,True,0
-16,0,0,26,1,6,630,0.00,0.00,0.00,1.12,155,0,0,2026-12-21T20:00:00Z,90,Taylor Harwood-Bellis,DEF,0,0,1,Aston Villa,2,0,False,0
-16,0,0,3,0,3,631,0.00,0.00,0.00,0.77,155,0,0,2026-12-21T20:00:00Z,17,Ibrahim Mbaye,MID,0,0,0,Aston Villa,2,0,False,0
+16,0,0,26,1,6,630,0.00,0.00,0.00,1.40,155,0,0,2026-12-21T20:00:00Z,90,Taylor Harwood-Bellis,DEF,0,0,1,Aston Villa,2,0,False,0
+16,0,0,3,0,3,631,0.00,0.00,0.00,1.03,155,0,0,2026-12-21T20:00:00Z,17,Ibrahim Mbaye,MID,0,0,0,Aston Villa,2,0,False,0
 16,0,2,31,0,2,632,0.00,0.21,0.21,1.41,158,1,1,2026-12-19T15:00:00Z,45,Ilyas Ansah,FWD,0,0,0,Hull City,1,2,False,0
 16,0,0,0,0,0,633,0.00,0.00,0.00,0.00,160,0,0,2026-12-20T14:00:00Z,0,Honest Ahanor,DEF,0,0,0,Crystal Palace,2,2,False,0
 16,0,1,31,0,5,634,0.03,0.22,0.19,1.39,153,1,1,2026-12-19T12:30:00Z,76,Matias Fernandez-Pardo,FWD,0,0,1,Newcastle,4,1,False,0
