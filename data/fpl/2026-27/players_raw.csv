@@ -10,7 +10,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 9,448104,1,3,2,Hincapie,Piero,Hincapié,a,,100,374,2,1,0,0.16,0.38,0.54,6.75,5,0,70,39,0
 10,198869,1,3,2,White,Benjamin,White,a,,100,811,11,0,5,0.20,1.92,2.12,8.59,5,0,241,49,5
 11,500040,1,3,2,Mosquera,Cristhian,Mosquera,a,,100,168,2,0,0,0.00,0.01,0.01,0.53,0,0,52,10,2
-12,223340,1,3,3,Saka,Bukayo,Saka,i,Thigh injury - Expected back 30 Dec,0,596,7,3,0,3.63,1.20,4.83,5.10,5,0,162,46,4
+12,223340,1,3,3,Saka,Bukayo,Saka,i,Thigh injury - Expected back 2 Jan,0,596,7,3,0,3.63,1.20,4.83,5.10,5,0,162,46,4
 13,204480,1,3,3,Rice,Declan,Rice,a,,100,1301,15,0,6,0.63,3.29,3.92,15.41,13,0,321,129,7
 14,232413,1,3,3,Eze,Eberechi,Eze,a,,,554,5,2,1,1.65,0.68,2.33,7.22,5,0,147,40,1
 15,184029,1,3,3,Ødegaard,Martin,Ødegaard,a,,,1383,17,5,2,3.71,4.14,7.85,16.17,15,0,398,70,7
@@ -336,7 +336,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 277,108416,11,88,2,Egan,John,Egan,a,,,1284,15,1,0,1.56,0.20,1.76,22.99,15,0,150,144,5
 278,501902,11,88,2,Hughes,Charlie,Hughes,a,,100,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 279,146426,11,88,2,Ajayi,Semi,Ajayi,a,,100,1481,17,1,0,1.11,0.13,1.23,25.46,16,0,232,139,7
-280,193278,11,88,2,Coyle,Lewie,Coyle,i,Concussion - Expected back 29 Dec,0,1027,14,0,0,0.33,0.16,0.49,17.86,12,0,134,48,5
+280,193278,11,88,2,Coyle,Lewie,Coyle,d,Concussion - 25% chance of playing,25,1027,14,0,0,0.33,0.16,0.49,17.86,12,0,134,48,5
 281,433590,11,88,2,Drameh,Cody,Drameh,u,Has joined Genoa permanently,0,65,0,0,0,0.05,0.00,0.05,0.87,0,0,8,6,0
 282,232351,11,88,2,Giles,Ryan,Giles,d,Calf injury - 50% chance of playing,50,934,10,0,2,0.02,0.83,0.85,15.41,10,0,164,55,5
 283,449428,11,88,2,Jacob,Matty,Jacob,u,Has joined Newport County on loan until January,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
@@ -583,7 +583,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 666,671875,17,4,3,Thompson,Kyran,Thompson,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 681,749271,17,4,4,Bernardinho Cá,Afner,Bernardinho Cá,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 167,463034,18,17,4,Delap,Liam,Delap,a,,100,1150,14,5,2,5.08,0.89,5.97,16.78,18,0,228,47,2
-201,247348,18,17,2,Muñoz,Daniel,Muñoz Mejía,a,,,1212,14,0,2,1.10,1.18,2.28,19.13,19,0,140,100,1
+201,247348,18,17,2,Muñoz,Daniel,Muñoz Mejía,d,Knee injury - 75% chance of playing,75,1212,14,0,2,1.10,1.18,2.28,19.13,19,0,140,100,1
 467,85633,18,17,1,Sels,Matz,Sels,a,,,1530,17,0,0,0.00,0.07,0.07,22.30,23,36,187,0,2
 468,221389,18,17,1,John,John Victor,Maciel Furtado,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 469,215136,18,17,2,N.Williams,Neco,Williams,a,,100,1353,15,1,1,1.06,1.45,2.51,21.02,22,0,172,89,2
@@ -591,7 +591,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 471,227444,18,17,2,Milenković,Nikola,Milenković,a,,100,834,9,0,1,0.53,0.24,0.77,10.99,12,0,85,82,1
 472,575476,18,17,2,Murillo,Murillo,Costa dos Santos,a,,100,1439,16,0,1,1.43,0.77,2.20,21.49,22,0,177,159,2
 473,159506,18,17,2,Aina,Ola,Aina,a,,,441,6,0,0,0.06,0.54,0.60,6.56,7,0,57,34,1
-474,575458,18,17,2,Jair Cunha,Jair,Paula da Cunha Filho,a,,100,1319,15,1,0,0.75,0.24,0.99,18.93,19,0,176,105,2
+474,575458,18,17,2,Jair Cunha,Jair,Paula da Cunha Filho,d,Knee injury - 75% chance of playing,75,1319,15,1,0,0.75,0.24,0.99,18.93,19,0,176,105,2
 475,500151,18,17,2,Savona,Nicolò,Savona,i,Knee injury - Unknown return date,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 476,204822,18,17,2,O.Richards,Omar,Richards,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 477,549067,18,17,2,Abbott,Zach,Abbott,u,Has joined Southampton on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
@@ -603,13 +603,13 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 484,503301,18,17,3,Hutchinson,Omari,Hutchinson,u,Has joined AC Milan on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 485,476887,18,17,3,Bakwa,Dilane,Bakwa,u,Has joined Lille on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 486,432714,18,17,3,McAtee,James,McAtee,a,,100,1019,12,0,0,1.43,1.88,3.31,14.46,16,0,204,135,2
-487,250199,18,17,3,Dominguez,Nicolás,Domínguez,d,Muscular injury - 75% chance of playing,75,74,1,0,0,0.00,0.01,0.01,0.95,0,0,11,7,1
+487,250199,18,17,3,Dominguez,Nicolás,Domínguez,a,,100,74,1,0,0,0.00,0.01,0.01,0.95,0,0,11,7,1
 488,210462,18,17,3,I.Sangaré,Ibrahim,Sangaré,a,,100,411,3,0,1,0.15,0.23,0.38,3.90,6,0,87,59,0
 489,204968,18,17,3,Yates,Ryan,Yates,a,,100,379,5,1,0,0.65,0.05,0.70,9.12,7,0,85,46,0
 490,60689,18,17,4,Wood,Chris,Wood,i,Hamstring injury - Expected back 5 Jan,0,204,0,0,0,1.65,0.02,1.67,2.73,3,0,33,8,0
 491,482973,18,17,4,Igor Jesus,Igor Jesus,Maciel da Cruz,a,,100,573,5,2,0,2.14,0.14,2.28,8.45,6,0,128,45,1
 493,465680,18,17,4,Kalimuendo,Arnaud,Kalimuendo,a,,,67,0,0,0,0.03,0.00,0.03,0.73,2,0,16,5,0
-558,204561,18,17,3,Schlager,Xaver,Schlager,a,,100,1296,15,0,2,0.61,1.49,2.10,18.63,19,0,249,174,2
+558,204561,18,17,3,Schlager,Xaver,Schlager,d,Knee injury - 75% chance of playing,75,1296,15,0,2,0.61,1.49,2.10,18.63,19,0,249,174,2
 581,568420,18,17,2,Diomande,Ousmane,Diomande,a,,,793,9,0,0,0.85,0.07,0.92,12.22,12,0,71,92,1
 590,428971,18,17,1,Benda,Steven,Benda,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 679,595085,18,17,3,McDonnell,Grady,McDonnell,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
@@ -621,7 +621,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 494,184254,19,6,1,Vicario,Guglielmo,Vicario,u,Has joined Juventus on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 495,214572,19,6,1,Austin,Brandon,Austin,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 496,485055,19,6,1,Kinsky,Antonín,Kinský,a,,,1530,17,0,0,0.00,0.00,0.00,18.85,17,45,314,0,7
-497,67089,19,6,1,Dubravka,Martin,Dubravka,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
+497,67089,19,6,1,Dubravka,Martin,Dubravka,i,Unspecified injury - Expected back 3 Jan,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 498,221466,19,6,2,Senesi,Marcos,Senesi Barón,a,,,358,3,0,0,0.00,0.18,0.18,5.35,4,0,75,44,1
 499,441164,19,6,2,Pedro Porro,Pedro,Porro Sauceda,a,,100,825,10,0,1,1.41,1.45,2.86,9.03,8,0,161,40,4
 500,221632,19,6,2,Romero,Cristian,Romero,u,Has joined Atletico Madrid permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
