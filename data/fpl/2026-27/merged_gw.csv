@@ -10635,32 +10635,32 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 16,0,0,0,0,0,684,0.00,0.00,0.00,0.00,151,0,0,2026-12-20T16:30:00Z,0,Reece Munro,DEF,0,0,0,Man Utd,2,3,False,0
 16,0,0,0,0,0,685,0.00,0.00,0.00,0.00,160,0,0,2026-12-20T14:00:00Z,0,Jack Whittaker,MID,0,0,0,Sunderland,2,2,True,0
 16,0,0,0,0,0,686,0.00,0.00,0.00,0.00,160,0,0,2026-12-20T14:00:00Z,0,Lucca Benetton,GK,0,0,0,Crystal Palace,2,2,False,0
-17,0,0,4,0,0,1,0.00,0.00,0.00,0.44,163,1,0,2026-12-27T19:00:00Z,90,David Raya Martín,GK,0,0,1,Arsenal,1,1,False,0
+17,0,0,4,0,0,1,0.00,0.00,0.00,0.55,163,1,0,2026-12-27T19:00:00Z,90,David Raya Martín,GK,0,0,1,Arsenal,1,1,False,0
 17,0,0,0,0,0,2,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Kepa Arrizabalaga Revuelta,GK,0,0,0,Arsenal,1,1,False,0
 17,0,0,0,0,0,3,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Illan Meslier,GK,0,0,0,Arsenal,1,1,False,0
-17,0,0,12,0,8,4,0.02,0.02,0.00,0.44,163,1,0,2026-12-27T19:00:00Z,90,Gabriel dos Santos Magalhães,DEF,0,0,1,Arsenal,1,1,False,0
-17,0,0,1,0,1,5,0.01,0.01,0.00,0.18,163,1,0,2026-12-27T19:00:00Z,34,Jurriën Timber,DEF,0,0,0,Arsenal,1,1,False,0
-17,0,0,15,0,10,6,0.01,0.01,0.00,0.44,163,1,0,2026-12-27T19:00:00Z,90,William Saliba,DEF,0,0,1,Arsenal,1,1,False,0
+17,0,0,12,0,8,4,0.02,0.02,0.00,0.55,163,1,0,2026-12-27T19:00:00Z,90,Gabriel dos Santos Magalhães,DEF,0,0,1,Arsenal,1,1,False,0
+17,0,0,1,0,1,5,0.01,0.01,0.00,0.21,163,1,0,2026-12-27T19:00:00Z,34,Jurriën Timber,DEF,0,0,0,Arsenal,1,1,False,0
+17,0,0,15,0,10,6,0.01,0.01,0.00,0.55,163,1,0,2026-12-27T19:00:00Z,90,William Saliba,DEF,0,0,1,Arsenal,1,1,False,0
 17,0,0,0,0,0,7,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Myles Lewis-Skelly,MID,0,0,0,Arsenal,1,1,False,0
-17,0,0,5,0,1,8,0.13,0.13,0.00,0.26,163,0,0,2026-12-27T19:00:00Z,56,Riccardo Calafiori,DEF,0,0,1,Arsenal,1,1,False,1
-17,0,0,7,0,2,9,0.12,0.12,0.00,0.18,163,1,0,2026-12-27T19:00:00Z,34,Piero Hincapié,DEF,0,0,0,Arsenal,1,1,False,0
-17,0,0,11,0,5,10,0.02,0.04,0.02,0.26,163,0,0,2026-12-27T19:00:00Z,55,Benjamin White,DEF,0,0,1,Arsenal,1,1,False,1
+17,0,0,5,0,1,8,0.13,0.13,0.00,0.34,163,0,0,2026-12-27T19:00:00Z,56,Riccardo Calafiori,DEF,0,0,1,Arsenal,1,1,False,1
+17,0,0,7,0,2,9,0.12,0.12,0.00,0.21,163,1,0,2026-12-27T19:00:00Z,34,Piero Hincapié,DEF,0,0,0,Arsenal,1,1,False,0
+17,0,0,11,0,5,10,0.02,0.04,0.02,0.34,163,0,0,2026-12-27T19:00:00Z,55,Benjamin White,DEF,0,0,1,Arsenal,1,1,False,1
 17,0,0,0,0,0,11,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Cristhian Mosquera,DEF,0,0,0,Arsenal,1,1,False,0
 17,0,0,0,0,0,12,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Bukayo Saka,MID,0,0,0,Arsenal,1,1,False,0
-17,0,0,21,0,3,13,0.03,0.05,0.02,0.44,163,1,0,2026-12-27T19:00:00Z,90,Declan Rice,MID,0,0,1,Arsenal,1,1,False,0
+17,0,0,21,0,3,13,0.03,0.05,0.02,0.55,163,1,0,2026-12-27T19:00:00Z,90,Declan Rice,MID,0,0,1,Arsenal,1,1,False,0
 17,0,0,3,0,0,14,0.03,0.03,0.00,0.12,163,1,0,2026-12-27T19:00:00Z,20,Eberechi Eze,MID,0,0,0,Arsenal,1,1,False,0
-17,1,1,28,0,4,15,0.40,0.40,0.00,0.44,163,1,0,2026-12-27T19:00:00Z,90,Martin Ødegaard,MID,0,0,1,Arsenal,1,1,False,0
-17,0,0,4,0,5,16,0.01,0.16,0.15,0.18,163,1,0,2026-12-27T19:00:00Z,33,Noni Madueke,MID,0,0,0,Arsenal,1,1,False,0
-17,0,0,16,0,9,17,0.23,0.23,0.00,0.44,163,1,0,2026-12-27T19:00:00Z,90,Mikel Merino Zazón,MID,0,0,1,Arsenal,1,1,False,0
+17,1,1,28,0,4,15,0.39,0.39,0.00,0.55,163,1,0,2026-12-27T19:00:00Z,90,Martin Ødegaard,MID,0,0,1,Arsenal,1,1,False,0
+17,0,0,3,0,4,16,0.01,0.16,0.15,0.21,163,1,0,2026-12-27T19:00:00Z,33,Noni Madueke,MID,0,0,0,Arsenal,1,1,False,0
+17,0,0,16,0,9,17,0.21,0.21,0.00,0.55,163,1,0,2026-12-27T19:00:00Z,90,Mikel Merino Zazón,MID,0,0,1,Arsenal,1,1,False,0
 17,0,0,0,0,0,18,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Gabriel Martinelli Silva,MID,0,0,0,Arsenal,1,1,False,0
 17,0,0,0,0,0,19,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Martín Zubimendi Ibáñez,MID,0,0,0,Arsenal,1,1,False,0
-17,0,0,3,0,4,20,0.01,0.60,0.59,0.26,163,0,0,2026-12-27T19:00:00Z,56,Max Dowman,MID,0,0,1,Arsenal,1,1,False,1
+17,0,0,3,0,4,20,0.01,0.55,0.54,0.34,163,0,0,2026-12-27T19:00:00Z,56,Max Dowman,MID,0,0,1,Arsenal,1,1,False,1
 17,0,0,0,0,0,21,0.00,0.00,0.00,0.00,164,0,0,2026-12-26T15:00:00Z,0,Christian Nørgaard,MID,0,0,0,Everton,2,0,True,0
 17,0,0,0,0,0,22,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Ethan Nwaneri,MID,0,0,0,Arsenal,1,1,False,0
 17,0,0,0,0,0,23,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Fábio Ferreira Vieira,MID,0,0,0,Arsenal,1,1,False,0
 17,0,0,0,0,0,24,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Reiss Nelson,MID,0,0,0,Arsenal,1,1,False,0
 17,0,0,3,0,0,25,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,4,Viktor Gyökeres,FWD,0,0,0,Arsenal,1,1,False,0
-17,0,3,34,0,1,26,0.03,0.71,0.68,0.44,163,1,1,2026-12-27T19:00:00Z,85,Kai Havertz,FWD,0,0,1,Arsenal,1,1,False,0
+17,0,3,34,0,1,26,0.03,0.58,0.55,0.55,163,1,1,2026-12-27T19:00:00Z,85,Kai Havertz,FWD,0,0,1,Arsenal,1,1,False,0
 17,0,0,0,0,0,27,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Gabriel Fernando de Jesus,FWD,0,0,0,Arsenal,1,1,False,0
 17,0,0,17,0,0,28,0.00,0.00,0.00,1.35,162,1,0,2026-12-27T14:00:00Z,90,Emiliano Martínez Romero,GK,0,4,1,Chelsea,3,1,False,0
 17,0,0,0,0,0,29,0.00,0.00,0.00,0.00,161,0,0,2026-12-26T12:30:00Z,0,Marco Bizot,GK,0,0,0,Aston Villa,0,2,True,0
@@ -10787,7 +10787,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 17,0,0,0,0,0,150,0.00,0.00,0.00,0.00,162,0,0,2026-12-27T14:00:00Z,0,Mamadou Sarr,DEF,0,0,0,Chelsea,3,1,False,0
 17,0,0,14,0,5,151,0.01,0.01,0.00,1.35,162,1,0,2026-12-27T14:00:00Z,90,Josh Acheampong,DEF,0,0,1,Chelsea,3,1,False,0
 17,0,0,0,0,0,152,0.00,0.00,0.00,0.00,162,0,0,2026-12-27T14:00:00Z,0,Marco Palestra,DEF,0,0,0,Chelsea,3,1,False,0
-17,0,0,16,0,8,153,0.00,0.12,0.12,1.49,163,1,1,2026-12-27T19:00:00Z,90,Axel Disasi,DEF,0,0,1,Crystal Palace,1,1,True,0
+17,0,0,16,0,8,153,0.00,0.12,0.12,1.33,163,1,1,2026-12-27T19:00:00Z,90,Axel Disasi,DEF,0,0,1,Crystal Palace,1,1,True,0
 17,1,1,31,0,2,154,0.27,0.36,0.09,1.34,162,1,0,2026-12-27T14:00:00Z,90,Cole Palmer,MID,0,0,1,Chelsea,3,1,False,0
 17,0,0,10,0,3,155,0.01,0.01,0.00,0.83,169,1,0,2026-12-26T20:00:00Z,63,Enzo Fernández,MID,0,0,1,Man City,2,1,False,0
 17,0,0,13,0,7,156,0.06,0.37,0.31,1.35,162,1,0,2026-12-27T14:00:00Z,90,Pedro Lomba Neto,MID,0,0,1,Chelsea,3,1,False,0
@@ -10832,23 +10832,23 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 17,0,0,0,0,0,195,0.00,0.00,0.00,0.00,162,0,0,2026-12-27T14:00:00Z,0,Ellis Simms,FWD,0,0,0,Coventry City,3,1,True,0
 17,0,0,0,0,0,196,0.00,0.00,0.00,0.00,162,0,0,2026-12-27T14:00:00Z,0,Jahnoah Markelo,FWD,0,0,0,Coventry City,3,1,True,0
 17,0,0,0,0,0,197,0.00,0.00,0.00,0.00,162,0,0,2026-12-27T14:00:00Z,0,Norman Bassette,FWD,0,0,0,Coventry City,3,1,True,0
-17,0,0,22,0,0,198,0.00,0.00,0.00,1.49,163,1,0,2026-12-27T19:00:00Z,90,Dean Henderson,GK,0,6,1,Crystal Palace,1,1,True,0
+17,0,0,23,0,0,198,0.00,0.00,0.00,1.33,163,1,0,2026-12-27T19:00:00Z,90,Dean Henderson,GK,0,6,1,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,199,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Walter Benítez,GK,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,8,0,10,200,0.01,0.01,0.00,1.35,162,1,0,2026-12-27T14:00:00Z,90,Maxence Lacroix,DEF,0,0,1,Chelsea,3,1,False,1
 17,0,0,7,0,9,201,0.06,0.06,0.00,0.23,168,0,0,2026-12-27T16:30:00Z,45,Daniel Muñoz Mejía,DEF,0,0,1,Nott'm Forest,0,2,False,0
-17,0,0,1,0,10,202,0.01,0.01,0.00,1.49,163,1,0,2026-12-27T19:00:00Z,90,Chris Richards,DEF,0,0,1,Crystal Palace,1,1,True,1
-17,0,0,14,0,7,203,0.00,0.00,0.00,1.49,163,1,0,2026-12-27T19:00:00Z,86,Jaydee Canvot,DEF,0,0,1,Crystal Palace,1,1,True,0
-17,0,0,18,0,6,204,0.00,0.00,0.00,1.49,163,1,0,2026-12-27T19:00:00Z,90,Tyrick Mitchell,DEF,0,0,1,Crystal Palace,1,1,True,0
+17,0,0,1,0,11,202,0.01,0.01,0.00,1.33,163,1,0,2026-12-27T19:00:00Z,90,Chris Richards,DEF,0,0,1,Crystal Palace,1,1,True,1
+17,0,0,14,0,7,203,0.00,0.00,0.00,1.33,163,1,0,2026-12-27T19:00:00Z,86,Jaydee Canvot,DEF,0,0,1,Crystal Palace,1,1,True,0
+17,0,0,18,0,6,204,0.00,0.00,0.00,1.33,163,1,0,2026-12-27T19:00:00Z,90,Tyrick Mitchell,DEF,0,0,1,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,205,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Borna Sosa,DEF,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,206,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Chadi Riad Dnanou,DEF,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,207,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Oscar Mingueza,DEF,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,208,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Ismaïla Sarr,MID,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,209,0.00,0.00,0.00,0.00,164,0,0,2026-12-26T15:00:00Z,0,Brennan Johnson,MID,0,0,0,Everton,2,0,True,0
-17,0,0,10,0,7,210,0.00,0.00,0.00,1.49,163,1,0,2026-12-27T19:00:00Z,90,Adam Wharton,MID,0,0,1,Crystal Palace,1,1,True,0
-17,0,0,12,0,15,211,0.01,0.10,0.09,1.49,163,1,0,2026-12-27T19:00:00Z,90,Yéremy Pino Santos,MID,0,0,1,Crystal Palace,1,1,True,0
+17,0,0,10,0,7,210,0.00,0.00,0.00,1.33,163,1,0,2026-12-27T19:00:00Z,90,Adam Wharton,MID,0,0,1,Crystal Palace,1,1,True,0
+17,0,0,12,0,15,211,0.01,0.12,0.11,1.33,163,1,0,2026-12-27T19:00:00Z,90,Yéremy Pino Santos,MID,0,0,1,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,212,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Will Hughes,MID,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,3,0,1,213,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,3,Jefferson Lerma Solís,MID,0,0,0,Crystal Palace,1,1,True,0
-17,1,2,31,0,11,214,0.13,0.18,0.05,1.49,163,1,0,2026-12-27T19:00:00Z,90,Daichi Kamada,MID,0,0,1,Crystal Palace,1,1,True,0
+17,1,2,31,0,10,214,0.13,0.21,0.08,1.33,163,1,0,2026-12-27T19:00:00Z,90,Daichi Kamada,MID,0,0,1,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,215,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Justin Devenny,MID,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,216,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Romain Esse,MID,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,217,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Matheus França de Oliveira,MID,0,0,0,Crystal Palace,1,1,True,0
@@ -10856,9 +10856,9 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 17,0,0,0,0,0,219,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Jesurun Rak-Sakyi,MID,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,220,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Rio Cardines,DEF,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,221,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Joél Drakes-Thomas,MID,0,0,0,Crystal Palace,1,1,True,0
-17,0,0,3,0,0,222,0.00,0.00,0.00,0.82,163,1,0,2026-12-27T19:00:00Z,23,Jørgen Strand Larsen,FWD,0,0,0,Crystal Palace,1,1,True,0
+17,0,0,3,0,1,222,0.00,0.00,0.00,0.69,163,1,0,2026-12-27T19:00:00Z,23,Jørgen Strand Larsen,FWD,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,223,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Jean-Philippe Mateta,FWD,0,0,0,Crystal Palace,1,1,True,0
-17,0,0,3,1,1,224,0.01,0.14,0.13,0.67,163,0,0,2026-12-27T19:00:00Z,66,Eddie Nketiah,FWD,0,0,1,Crystal Palace,1,1,True,0
+17,0,0,3,1,1,224,0.01,0.19,0.18,0.63,163,0,0,2026-12-27T19:00:00Z,66,Eddie Nketiah,FWD,0,0,1,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,225,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Christantus Uche,FWD,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,12,0,0,226,0.00,0.00,0.00,1.04,164,2,0,2026-12-26T15:00:00Z,90,Jordan Pickford,GK,0,3,1,Everton,2,0,True,0
 17,0,0,0,0,0,227,0.00,0.00,0.00,0.00,164,0,0,2026-12-26T15:00:00Z,0,Mark Travers,GK,0,0,0,Everton,2,0,True,0
@@ -11191,7 +11191,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 17,0,0,0,0,0,554,0.00,0.00,0.00,0.00,167,0,0,2026-12-26T15:00:00Z,0,Kayne van Oevelen,GK,0,0,0,Ipswich Town,0,0,True,0
 17,0,0,0,0,0,555,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Remi Matthews,GK,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,0,0,0,556,0.00,0.00,0.00,0.00,166,0,0,2026-12-26T17:30:00Z,0,Matt Targett,DEF,0,0,0,Hull City,1,1,True,0
-17,0,0,14,1,7,557,0.07,0.11,0.04,0.31,163,0,0,2026-12-27T19:00:00Z,69,Christos Tzolis,MID,0,0,1,Arsenal,1,1,False,0
+17,0,0,14,1,7,557,0.05,0.11,0.06,0.42,163,0,0,2026-12-27T19:00:00Z,69,Christos Tzolis,MID,0,0,1,Arsenal,1,1,False,0
 17,0,0,17,0,11,558,0.41,0.41,0.00,0.48,168,2,0,2026-12-27T16:30:00Z,65,Xaver Schlager,MID,0,0,1,Nott'm Forest,0,2,False,0
 17,0,0,0,0,0,559,0.00,0.00,0.00,0.00,169,0,0,2026-12-26T20:00:00Z,0,Aladji Bamba,MID,0,0,0,Newcastle,2,1,True,0
 17,0,0,0,0,0,560,0.00,0.00,0.00,0.00,162,0,0,2026-12-27T14:00:00Z,0,Mike Penders,GK,0,0,0,Chelsea,3,1,False,0
@@ -11222,7 +11222,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 17,0,0,0,0,0,585,0.00,0.00,0.00,0.00,166,0,0,2026-12-26T17:30:00Z,0,Lucas Herrington,DEF,0,0,0,Hull City,1,1,True,0
 17,0,0,2,0,4,586,0.00,0.00,0.00,2.22,166,1,0,2026-12-26T17:30:00Z,53,Nobel Mendy,DEF,0,0,1,Hull City,1,1,True,0
 17,0,0,0,0,0,587,0.00,0.00,0.00,0.00,169,0,0,2026-12-26T20:00:00Z,0,Gerónimo Rulli,GK,0,0,0,Man City,2,1,False,0
-17,0,0,6,0,13,588,0.00,0.00,0.00,1.49,163,1,0,2026-12-27T19:00:00Z,90,Anan Khalaili,DEF,0,0,1,Crystal Palace,1,1,True,0
+17,0,0,6,0,13,588,0.00,0.00,0.00,1.33,163,1,0,2026-12-27T19:00:00Z,90,Anan Khalaili,DEF,0,0,1,Crystal Palace,1,1,True,0
 17,0,0,16,0,13,589,0.03,0.20,0.17,2.91,166,1,0,2026-12-26T17:30:00Z,90,Lucas Gourna-Douath,MID,0,0,1,Hull City,1,1,True,1
 17,0,0,0,0,0,590,0.00,0.00,0.00,0.00,168,0,0,2026-12-27T16:30:00Z,0,Steven Benda,GK,0,0,0,Nott'm Forest,0,2,False,0
 17,0,0,8,0,3,591,0.02,0.16,0.14,0.35,167,0,0,2026-12-26T15:00:00Z,23,Julio Enciso,MID,0,0,0,Ipswich Town,0,0,True,0
@@ -11281,7 +11281,7 @@ GW,assists,bonus,bps,clean_sheets,defensive_contribution,element,expected_assist
 17,0,0,0,0,0,644,0.00,0.00,0.00,0.00,163,0,0,2026-12-27T19:00:00Z,0,Quinten Timber,MID,0,0,0,Crystal Palace,1,1,True,0
 17,0,0,3,0,2,645,0.00,0.00,0.00,0.14,166,0,0,2026-12-26T17:30:00Z,3,Christos Mouzakitis,MID,0,0,0,Hull City,1,1,True,0
 17,0,0,0,0,0,646,0.00,0.00,0.00,0.00,164,0,0,2026-12-26T15:00:00Z,0,Malick Fofana,MID,0,0,0,Sunderland,2,0,False,0
-17,0,0,8,0,8,647,0.06,0.11,0.05,1.49,163,1,0,2026-12-27T19:00:00Z,86,Darío Osorio,MID,0,0,1,Crystal Palace,1,1,True,1
+17,0,0,8,0,8,647,0.27,0.32,0.05,1.33,163,1,0,2026-12-27T19:00:00Z,86,Darío Osorio,MID,0,0,1,Crystal Palace,1,1,True,1
 17,0,0,0,0,0,648,0.00,0.00,0.00,0.00,161,0,0,2026-12-26T12:30:00Z,0,Jean-Mattéo Bahoya,MID,0,0,0,Leeds,0,2,False,0
 17,0,0,0,0,0,649,0.00,0.00,0.00,0.00,164,0,0,2026-12-26T15:00:00Z,0,Ainsley Maitland-Niles,DEF,0,0,0,Everton,2,0,True,0
 17,0,0,-3,0,11,650,0.14,0.14,0.00,3.49,165,4,0,2026-12-26T15:00:00Z,90,David Affengruber,DEF,0,0,1,Fulham,4,0,True,0
