@@ -80,7 +80,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 69,503139,3,91,3,Scott,Alex,Scott,a,,100,880,10,1,3,1.32,1.47,2.79,15.21,13,0,231,116,2
 70,222683,3,91,3,Kluivert,Justin,Kluivert,a,,100,1010,13,4,4,3.88,2.25,6.13,13.59,10,0,284,57,7
 71,155408,3,91,3,Cook,Lewis,Cook,a,,,548,5,0,1,0.11,0.46,0.57,9.81,4,0,91,55,5
-72,496208,3,91,3,Gannon-Doak,Ben,Gannon-Doak,a,,100,105,0,0,0,0.12,0.30,0.42,2.74,4,0,46,23,0
+72,496208,3,91,3,Gannon-Doak,Ben,Gannon-Doak,i,Concussion - Expected back 5 Jan,0,105,0,0,0,0.12,0.30,0.42,2.74,4,0,46,23,0
 73,200785,3,91,3,Adams,Tyler,Adams,a,,100,1397,16,0,0,0.22,0.89,1.11,17.96,21,0,227,200,6
 74,111317,3,91,3,Brooks,David,Brooks,a,,100,199,1,1,0,1.46,0.28,1.74,3.65,6,0,55,20,0
 75,158499,3,91,3,Christie,Ryan,Christie,s,Suspended until 5 Jan,0,684,8,0,1,1.27,1.42,2.69,7.83,10,0,143,95,5
@@ -268,8 +268,8 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 588,570794,8,31,2,Khalaili,Anan,Khalaili,a,,100,1072,11,1,0,1.28,1.04,2.32,25.68,30,0,66,120,1
 595,559152,8,31,3,Gozo,Zavier,Gozo,a,,,50,0,0,0,0.53,0.03,0.56,2.25,3,0,17,6,0
 633,605972,8,31,2,Ahanor,Honest,Ahanor,i,Hamstring injury - Expected back 6 Jan,0,160,2,0,0,0.00,0.01,0.01,3.17,7,0,10,19,0
-643,172850,8,31,2,Chilwell,Ben,Chilwell,d,Calf injury - 50% chance of playing,50,314,3,1,0,0.27,0.11,0.38,7.65,5,0,57,28,1
-644,450063,8,31,3,Timber,Quinten,Timber,i,Ankle injury - Expected back 2 Jan,0,598,7,0,2,0.49,0.40,0.89,14.88,20,0,142,71,1
+643,172850,8,31,2,Chilwell,Ben,Chilwell,i,Calf injury - Expected back 24 Jan,0,314,3,1,0,0.27,0.11,0.38,7.65,5,0,57,28,1
+644,450063,8,31,3,Timber,Quinten,Timber,d,Ankle injury - 50% chance of playing,50,598,7,0,2,0.49,0.40,0.89,14.88,20,0,142,71,1
 647,533646,8,31,3,Osorio,Darío,Osorio,a,,,435,5,2,5,0.93,1.42,2.35,7.32,3,0,162,46,3
 686,697694,8,31,1,Benetton,Lucca,Benetton,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 691,643426,8,31,2,Benamar,Dean,Benamar,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
@@ -337,7 +337,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 277,108416,11,88,2,Egan,John,Egan,a,,,1352,16,1,0,1.56,0.20,1.76,25.07,18,0,147,150,5
 278,501902,11,88,2,Hughes,Charlie,Hughes,a,,100,45,0,0,0,0.00,0.00,0.00,0.55,2,0,0,7,0
 279,146426,11,88,2,Ajayi,Semi,Ajayi,a,,100,1571,18,1,0,1.11,0.13,1.23,27.77,21,0,216,145,7
-280,193278,11,88,2,Coyle,Lewie,Coyle,i,Concussion - Expected back 2 Jan,0,1027,14,0,0,0.33,0.16,0.49,17.86,12,0,134,48,5
+280,193278,11,88,2,Coyle,Lewie,Coyle,d,Concussion - 75% chance of playing,75,1027,14,0,0,0.33,0.16,0.49,17.86,12,0,134,48,5
 281,433590,11,88,2,Drameh,Cody,Drameh,u,Has joined Genoa permanently,0,65,0,0,0,0.05,0.00,0.05,0.87,0,0,8,6,0
 282,232351,11,88,2,Giles,Ryan,Giles,a,,100,1024,11,0,2,0.02,0.89,0.91,17.72,15,0,156,59,5
 283,449428,11,88,2,Jacob,Matty,Jacob,u,Has joined Newport County on loan until January,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
@@ -590,7 +590,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 468,221389,18,17,1,John,John Victor,Maciel Furtado,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 469,215136,18,17,2,N.Williams,Neco,Williams,a,,100,1443,16,1,2,1.18,1.50,2.68,22.51,24,0,193,98,2
 470,485047,18,17,2,Morato,Felipe,Rodrigues da Silva,u,Has joined West Ham on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-471,227444,18,17,2,Milenković,Nikola,Milenković,a,,100,924,10,0,1,0.53,0.25,0.78,12.48,14,0,83,94,1
+471,227444,18,17,2,Milenković,Nikola,Milenković,d,Ankle injury - 75% chance of playing,75,924,10,0,1,0.53,0.25,0.78,12.48,14,0,83,94,1
 472,575476,18,17,2,Murillo,Murillo,Costa dos Santos,a,,100,1529,17,0,1,1.60,0.82,2.42,22.98,24,0,182,168,2
 473,159506,18,17,2,Aina,Ola,Aina,a,,,450,6,0,0,0.06,0.54,0.60,6.64,7,0,60,36,1
 474,575458,18,17,2,Jair Cunha,Jair,Paula da Cunha Filho,a,,100,1409,16,1,0,1.05,0.26,1.31,20.42,21,0,175,112,2
@@ -601,7 +601,7 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 479,538638,18,17,2,Bindon,Tyler,Bindon,u,Has joined Charlton Athletic on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 480,222531,18,17,3,Gibbs-White,Morgan,Gibbs-White,a,,100,1530,17,4,4,6.34,4.08,10.42,22.65,24,0,388,87,2
 482,209046,18,17,3,Hudson-Odoi,Callum,Hudson-Odoi,a,,100,89,0,0,0,0.21,0.10,0.31,1.20,0,0,27,10,0
-483,456512,18,17,3,Ndoye,Dan,Ndoye,d,Thigh injury - 75% chance of playing,75,961,15,4,1,4.25,1.62,5.87,14.08,17,0,188,54,2
+483,456512,18,17,3,Ndoye,Dan,Ndoye,d,Thigh injury - 25% chance of playing,25,961,15,4,1,4.25,1.62,5.87,14.08,17,0,188,54,2
 484,503301,18,17,3,Hutchinson,Omari,Hutchinson,u,Has joined AC Milan on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 485,476887,18,17,3,Bakwa,Dilane,Bakwa,u,Has joined Lille on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 486,432714,18,17,3,McAtee,James,McAtee,a,,100,1099,13,0,0,1.54,2.02,3.56,15.88,18,0,221,142,2
