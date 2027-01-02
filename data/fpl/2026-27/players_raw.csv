@@ -274,25 +274,25 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 686,697694,8,31,1,Benetton,Lucca,Benetton,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 691,643426,8,31,2,Benamar,Dean,Benamar,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 21,128295,9,11,3,Nørgaard,Christian,Nørgaard,i,Achilles injury - Unknown return date,0,10,0,0,0,0.00,0.00,0.00,1.10,2,0,2,2,0
-209,242898,9,11,3,Johnson,Brennan,Johnson,a,,,567,7,0,0,1.27,0.39,1.66,11.09,9,0,64,37,3
-226,111234,9,11,1,Pickford,Jordan,Pickford,a,,,1710,19,0,0,0.00,0.14,0.14,30.36,28,53,278,0,5
+209,242898,9,11,3,Johnson,Brennan,Johnson,a,,,567,7,0,0,1.27,0.39,1.66,10.85,9,0,63,37,3
+226,111234,9,11,1,Pickford,Jordan,Pickford,a,,,1710,19,0,0,0.00,0.14,0.14,30.12,28,53,275,0,5
 227,229600,9,11,1,Travers,Mark,Travers,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 228,138001,9,11,1,King,Tom,King,a,,,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-229,17761,9,11,2,Tarkowski,James,Tarkowski,a,,100,1389,16,1,1,0.24,0.25,0.49,23.76,23,0,230,162,5
-230,480455,9,11,2,Branthwaite,Jarrad,Branthwaite,d,Knee injury - 75% chance of playing,75,1575,18,0,1,1.40,0.31,1.71,27.26,26,0,230,186,5
-231,106611,9,11,2,Keane,Michael,Keane,a,,,356,3,0,0,0.22,0.10,0.32,7.77,7,0,27,34,0
-232,512462,9,11,2,O'Brien,Jake,O'Brien,a,,,756,7,1,0,0.58,0.11,0.69,13.60,14,0,86,69,2
-233,224967,9,11,2,Mykolenko,Vitalii,Mykolenko,s,Suspended until 16 Jan,0,1596,18,0,1,0.38,1.20,1.58,28.98,26,0,238,127,5
+229,17761,9,11,2,Tarkowski,James,Tarkowski,a,,100,1389,16,1,1,0.24,0.25,0.49,23.52,23,0,230,162,5
+230,480455,9,11,2,Branthwaite,Jarrad,Branthwaite,d,Knee injury - 75% chance of playing,75,1575,18,0,1,1.40,0.31,1.71,27.01,26,0,231,187,5
+231,106611,9,11,2,Keane,Michael,Keane,a,,,356,3,0,0,0.22,0.10,0.32,7.78,7,0,27,34,0
+232,512462,9,11,2,O'Brien,Jake,O'Brien,a,,,756,7,1,0,0.58,0.11,0.69,13.36,14,0,86,69,2
+233,224967,9,11,2,Mykolenko,Vitalii,Mykolenko,s,Suspended until 16 Jan,0,1596,18,0,1,0.38,1.20,1.58,28.74,26,0,238,127,5
 234,243571,9,11,2,Patterson,Nathan,Patterson,u,Has joined Torino permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 235,499300,9,11,2,Aznou,Adam,Aznou,u,Has joined Malaga on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-236,215413,9,11,3,Dewsbury-Hall,Kiernan,Dewsbury-Hall,a,,,1668,19,4,2,3.61,2.72,6.33,28.70,27,0,432,143,5
+236,215413,9,11,3,Dewsbury-Hall,Kiernan,Dewsbury-Hall,a,,,1668,19,4,2,3.58,2.72,6.30,28.46,27,0,432,143,5
 238,114283,9,11,3,Grealish,Jack,Grealish,a,,100,859,8,0,0,0.41,1.98,2.39,14.76,16,0,179,65,1
-239,232928,9,11,3,Garner,James,Garner,a,,100,1492,17,0,1,0.99,2.04,3.03,25.08,24,0,300,199,4
+239,232928,9,11,3,Garner,James,Garner,a,,100,1492,17,0,1,1.01,2.04,3.05,24.84,24,0,302,199,4
 242,550615,9,11,3,George,Tyrique,George,a,,,969,10,1,1,0.81,1.61,2.42,14.45,13,0,208,65,4
-243,502697,9,11,3,Alcaraz,Carlos,Alcaraz Durán,a,,,238,2,1,0,1.20,0.13,1.33,3.37,3,0,67,29,1
-244,609873,9,11,3,Armstrong,Harrison,Armstrong,s,Suspended until 16 Jan,0,1323,14,1,1,1.49,0.89,2.38,22.41,20,0,236,131,5
+243,502697,9,11,3,Alcaraz,Carlos,Alcaraz Durán,a,,,238,2,1,0,1.21,0.13,1.34,3.13,3,0,68,29,1
+244,609873,9,11,3,Armstrong,Harrison,Armstrong,s,Suspended until 16 Jan,0,1323,14,1,1,1.49,0.89,2.38,22.17,20,0,236,131,5
 245,496661,9,11,3,Dibling,Tyler,Dibling,a,,,456,6,1,1,0.74,0.80,1.54,9.01,8,0,108,35,0
-246,513466,9,11,3,Röhl,Merlin,Röhl,a,,100,1063,14,0,1,0.11,0.48,0.59,21.72,21,0,156,98,2
+246,513466,9,11,3,Röhl,Merlin,Röhl,a,,100,1063,14,0,1,0.11,0.48,0.59,21.48,21,0,156,98,2
 247,244860,9,11,3,Hackney,Hayden,Hackney,d,Achilles injury - 75% chance of playing,75,620,7,0,1,0.23,0.54,0.77,13.55,11,0,134,65,1
 248,486385,9,11,4,Beto,Norberto Bercique,Gomes Betuncal,u,Has joined Fiorentina permanently,0,31,0,0,0,0.09,0.00,0.09,1.92,0,0,5,1,0
 249,586309,9,11,4,Barry,Thierno,Barry,a,,,1478,17,7,2,10.09,0.52,10.61,24.59,24,0,269,46,4
@@ -409,27 +409,27 @@ id,code,team,team_code,element_type,web_name,first_name,second_name,status,news,
 602,524180,12,40,3,Humphreys,Cameron,Humphreys,u,Has joined Huddersfield Town on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 619,218543,12,40,3,Palacios,Exequiel,Palacios,i,Hamstring injury - Unknown return date,0,868,10,0,0,0.02,0.44,0.46,20.17,20,0,182,145,0
 640,431639,12,40,4,Flemming,Zian,Flemming,a,,,466,3,2,0,2.07,0.07,2.14,10.78,7,0,107,27,1
-260,153682,13,2,3,Wilson,Harry,Wilson,a,,100,691,6,0,3,1.20,1.42,2.62,10.44,5,0,140,52,4
+260,153682,13,2,3,Wilson,Harry,Wilson,a,,100,691,6,0,3,1.20,1.42,2.62,10.46,5,0,140,52,4
 326,201595,13,2,1,Perri,Lucas Estella,Perri,u,Has joined Torino on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 327,434752,13,2,2,Bijol,Jaka,Bijol,a,,,270,3,0,0,0.13,0.00,0.13,4.50,2,0,64,39,2
-329,214225,13,2,2,Rodon,Joe,Rodon,a,,100,315,4,0,0,0.21,0.17,0.38,2.79,2,0,70,23,2
-330,226182,13,2,2,Bogle,Jayden,Bogle,a,,100,1525,18,2,2,2.97,1.57,4.54,14.83,11,0,358,81,10
-331,243526,13,2,2,Gudmundsson,Gabriel,Gudmundsson,a,,100,1149,14,0,2,0.30,0.69,0.99,13.84,8,0,247,57,6
+329,214225,13,2,2,Rodon,Joe,Rodon,a,,100,315,4,0,0,0.21,0.17,0.38,2.81,2,0,70,23,2
+330,226182,13,2,2,Bogle,Jayden,Bogle,a,,100,1525,18,2,2,2.97,1.54,4.51,14.81,11,0,356,81,10
+331,243526,13,2,2,Gudmundsson,Gabriel,Gudmundsson,a,,100,1149,14,0,2,0.30,0.69,0.99,13.82,8,0,247,57,6
 332,220627,13,2,2,Justin,James,Justin,a,,100,1578,19,2,0,1.36,2.20,3.56,18.59,14,0,330,119,8
 333,437738,13,2,2,Bornauw,Sebastiaan,Bornauw,u,Has joined Hamburg SV on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 334,522047,13,2,2,Muharemović,Tarik,Muharemović,a,,,1710,19,0,2,1.22,0.45,1.67,20.47,15,0,344,190,8
-335,466525,13,2,3,Stach,Anton,Stach,a,,100,848,7,3,0,1.84,0.90,2.74,11.54,8,0,204,94,3
-336,435997,13,2,3,Okafor,Noah,Okafor,a,,100,892,12,5,0,2.03,1.04,3.07,7.75,7,0,242,47,6
+335,466525,13,2,3,Stach,Anton,Stach,a,,100,848,7,3,0,1.84,0.90,2.74,11.56,8,0,204,94,3
+336,435997,13,2,3,Okafor,Noah,Okafor,a,,100,892,12,5,0,1.91,0.96,2.87,7.73,7,0,242,47,6
 337,427637,13,2,3,Aaronson,Brenden,Aaronson,i,Foot injury - Unknown return date,0,379,3,1,0,0.23,0.06,0.29,6.96,5,0,93,33,2
-338,199598,13,2,3,Ampadu,Ethan,Ampadu,a,,100,1620,18,0,3,0.61,1.35,1.96,18.81,13,0,267,198,8
-339,180135,13,2,3,Longstaff,Sean,Longstaff,a,,,831,10,3,3,1.17,1.28,2.45,8.28,7,0,215,59,7
+338,199598,13,2,3,Ampadu,Ethan,Ampadu,a,,100,1620,18,0,3,0.61,1.36,1.97,18.81,13,0,267,198,8
+339,180135,13,2,3,Longstaff,Sean,Longstaff,a,,,831,10,3,3,1.17,1.27,2.44,8.26,7,0,215,59,7
 341,492859,13,2,3,Gnonto,Wilfried,Gnonto,u,Has joined ACF Fiorentina on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 342,221399,13,2,3,Harrison,Jack,Harrison,u,Has joined New England Revolution permanently,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
-343,200617,13,2,3,James,Daniel,James,a,,100,224,1,1,1,0.99,0.60,1.59,3.05,2,0,76,24,0
+343,200617,13,2,3,James,Daniel,James,a,,100,224,1,1,1,0.99,0.60,1.59,3.07,2,0,76,24,0
 344,486520,13,2,3,Gruev,Ilia,Gruev,a,,100,72,1,0,0,0.00,0.01,0.01,2.20,2,0,7,6,0
-345,248056,13,2,3,Tanaka,Tanaka,Ao,a,,,1279,17,0,3,2.25,0.44,2.69,13.45,12,0,237,146,8
-346,177815,13,2,4,Calvert-Lewin,Dominic,Calvert-Lewin,a,,100,1635,19,11,3,12.39,0.79,13.18,18.75,14,0,393,60,9
-347,174594,13,2,4,Nmecha,Lukas,Nmecha,a,,100,298,1,0,2,1.30,0.36,1.66,6.37,2,0,92,19,1
+345,248056,13,2,3,Tanaka,Tanaka,Ao,a,,,1279,17,0,3,2.24,0.44,2.68,13.43,12,0,237,146,8
+346,177815,13,2,4,Calvert-Lewin,Dominic,Calvert-Lewin,a,,100,1635,19,11,3,12.29,0.79,13.08,18.75,14,0,393,60,9
+347,174594,13,2,4,Nmecha,Lukas,Nmecha,a,,100,298,1,0,2,1.30,0.36,1.66,6.39,2,0,92,19,1
 348,235826,13,2,4,Piroe,Joël,Piroe,u,Has joined West Ham United on loan for the rest of the season,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 349,565297,13,2,4,Mateo Joseph,Mateo,Joseph Fernández-Regatillo,i,Knee injury - Unknown return date,0,0,0,0,0,0.00,0.00,0.00,0.00,0,0,0,0,0
 385,432720,13,2,1,Trafford,James,Trafford,a,,,1710,19,0,0,0.00,0.03,0.03,20.47,15,59,388,0,8
